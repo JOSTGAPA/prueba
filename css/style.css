@@ -1,19 +1,27 @@
-
 /* ========================================= */
 /* 1. RESETEO Y BASE                         */
 /* ========================================= */
 * {
-    margin: 0;                  /*Elimina márgenes por defecto*/
-    padding: 0;                 /*Elimina rellenos por defecto*/
-    box-sizing: border-box;     /*Hace que el ancho y alto incluyan el contenido, padding y borde*/
+    margin: 0;
+    /*Elimina márgenes por defecto*/
+    padding: 0;
+    /*Elimina rellenos por defecto*/
+    box-sizing: border-box;
+    /*Hace que el ancho y alto incluyan el contenido, padding y borde*/
 }
 
-body { /*estructura general de todas las página*/
-    color: #33455c;               /*Define color de texto*/
-    min-height: 100vh;              /*Asegura que el cuerpo ocupe al menos toda la altura de la ventana */
-    display: flex;                  /*Organiza los elementos con Flexbox*/
-    flex-direction: column;         /*se usa para que los elementos se alineen en columna */
-    font-family: Arial, sans-serif; /*Define el tipo de la letra de la página*/
+body {
+    /*estructura general de todas las página*/
+    color: #33455c;
+    /*Define color de texto*/
+    min-height: 100vh;
+    /*Asegura que el cuerpo ocupe al menos toda la altura de la ventana */
+    display: flex;
+    /*Organiza los elementos con Flexbox*/
+    flex-direction: column;
+    /*se usa para que los elementos se alineen en columna */
+    font-family: Arial, sans-serif;
+    /*Define el tipo de la letra de la página*/
     /*SE VE EN:
     - Página principal / Inicio
     - Hombre
@@ -28,13 +36,19 @@ body { /*estructura general de todas las página*/
 /* ========================================= */
 /* 2. CABECERA Y NAVEGACIÓN                  */
 /* ========================================= */
-.header { /*parte superior de todas las páginas*/
-    background-color: #293b53;        /*Color de fondo del encabezado*/
-    padding: 20px 40px;                 /*Agrega espacio arriba-abajo y a los lados */
-    display: flex;                      /*Coloca el logo y el menú usando flexbox*/
-    justify-content: space-between;     /* Separa el logo del menú */
-    align-items: center;                /*Centra verticalmente el logo y el menú */
-     /*SE VE EN:
+.header {
+    /*parte superior de todas las páginas*/
+    background-color: #293b53;
+    /*Color de fondo del encabezado*/
+    padding: 20px 40px;
+    /*Agrega espacio arriba-abajo y a los lados */
+    display: flex;
+    /*Coloca el logo y el menú usando flexbox*/
+    justify-content: space-between;
+    /* Separa el logo del menú */
+    align-items: center;
+    /*Centra verticalmente el logo y el menú */
+    /*SE VE EN:
     - Inicio
     - Hombre
     - Mujer
@@ -43,322 +57,483 @@ body { /*estructura general de todas las página*/
     - Lentes de contacto*/
 }
 
-.logo-header { /*logo que aparece en la cabecera*/
-    width: 150px;       /*Define el ancho del logo*/
-    height: auto;       /*Mantiene la proporción de la imagen*/
-    display: block;     /*Hace que el logo se muestre como un bloque */
-     /* SE VE EN EL ENCABEZADO DE TODAS LAS PÁGINAS */
+.logo-header {
+    /*logo que aparece en la cabecera*/
+    width: 150px;
+    /*Define el ancho del logo*/
+    height: auto;
+    /*Mantiene la proporción de la imagen*/
+    display: block;
+    /*Hace que el logo se muestre como un bloque */
+    /* SE VE EN EL ENCABEZADO DE TODAS LAS PÁGINAS */
 }
 
-.nav-bar { /* Contenedor del menú de navegación */
-    display: flex;              /*Permite organizar los elementos del menú*/
-    align-items: center;         /*Centra verticalmente el menú*/
-    margin-left: auto;           /*Mueve el menú hacia la derecha*/
-     /* SE VE EN LA PARTE SUPERIOR DE TODAS LAS PÁGINAS */
+.nav-bar {
+    /* Contenedor del menú de navegación */
+    display: flex;
+    /*Permite organizar los elementos del menú*/
+    align-items: center;
+    /*Centra verticalmente el menú*/
+    margin-left: auto;
+    /*Mueve el menú hacia la derecha*/
+    /* SE VE EN LA PARTE SUPERIOR DE TODAS LAS PÁGINAS */
 }
 
-.nav-menu { /* Lista de elementos del menú */
-    display: flex;                  /*Coloca las opciones una al lado de otra*/
-    list-style: none;               /*Quita los puntos de la lista*/
-    gap: 20px;                      /*Deja 20px de separacion entre las opciones*/
-    align-items: center;            /*Centra las opciones verticalmente*/
-    text-transform: uppercase;      /*Convierte los textos del menú a mayúsculas*/
+.nav-menu {
+    /* Lista de elementos del menú */
+    display: flex;
+    /*Coloca las opciones una al lado de otra*/
+    list-style: none;
+    /*Quita los puntos de la lista*/
+    gap: 20px;
+    /*Deja 20px de separacion entre las opciones*/
+    align-items: center;
+    /*Centra las opciones verticalmente*/
+    text-transform: uppercase;
+    /*Convierte los textos del menú a mayúsculas*/
     /*SE VE EN: 
     INICIO → HOMBRE → MUJER → NIÑOS → LENTES DE CONTACTO → SEDES*/
 }
 
-.nav-menu > li { /* seleciona Cada elemento del menú <li>*/
-    position: relative;     /*Permite colocar correctamente los menús desplegables*/
+.nav-menu>li {
+    /* seleciona Cada elemento del menú <li>*/
+    position: relative;
+    /*Permite colocar correctamente los menús desplegables*/
     /* SE VE EN CADA OPCIÓN DEL MENÚ SUPERIOR */
 }
 
-.nav-menu a { /* Estilos para los enlaces del menú <a>*/
-    text-decoration: none;          /*Quita el subrayado de los enlaces*/
-    color: white;                 /*Pone los textos del menú en blanco*/
-    font-size: 0.9rem;              /*Define el tamaño de la letra*/
-    transition: color 0.3s ease;    /*Hace suave el cambio de color al pasar el mouse*/
+.nav-menu a {
+    /* Estilos para los enlaces del menú <a>*/
+    text-decoration: none;
+    /*Quita el subrayado de los enlaces*/
+    color: white;
+    /*Pone los textos del menú en blanco*/
+    font-size: 0.9rem;
+    /*Define el tamaño de la letra*/
+    transition: color 0.3s ease;
+    /*Hace suave el cambio de color al pasar el mouse*/
     /* SE VE EN LOS ENLACES DEL MENÚ SUPERIOR */
 }
 
-.nav-menu a:hover { /*Efecto hover para los enlaces del menú al pasar el cursor */
-    color: #c96c14;     /*Cambia el texto a color naranja*/
-     /* SE VE AL PASAR EL MOUSE SOBRE LAS OPCIONES DEL MENÚ */
+.nav-menu a:hover {
+    /*Efecto hover para los enlaces del menú al pasar el cursor */
+    color: #c96c14;
+    /*Cambia el texto a color naranja*/
+    /* SE VE AL PASAR EL MOUSE SOBRE LAS OPCIONES DEL MENÚ */
 }
 
-.dropdown-menu {/* Menú Desplegable */
-    background-color: #33455c;            /*Color de fondo del menú desplegable*/
-    position: absolute;                     /*Permite colocar el menú sobre otros elementos*/
-    top: 100%;                              /*Coloca el menú debajo de la opción principal*/
-    left: 0;                                /*Alinea el menú con el lado izquierdo*/
-    min-width: 180px;                       /*Define un ancho mínimo*/
-    border-radius: 8px;                     /*Redondea las esquinas*/
-    padding: 10px 0;                        /*Agrega espacio arriba y abajo*/
-    list-style: none;                       /*Quita los puntos de la lista*/
-    opacity: 0;                             /*Lo hace invisible inicialmente*/
-    visibility: hidden;                     /*Oculta el menú*/
-    transform: translateY(10px);            /*Lo mueve ligeramente hacia abajo*/
-    transition: all 0.3s ease;              /*Hace suave la aparición del menú*/
-    z-index: 100;                           /*Hace que aparezca por encima de otros elementos*/
-     /*SE VE EN LOS MENÚS DESPLEGABLES:
+.dropdown-menu {
+    /* Menú Desplegable */
+    background-color: #33455c;
+    /*Color de fondo del menú desplegable*/
+    position: absolute;
+    /*Permite colocar el menú sobre otros elementos*/
+    top: 100%;
+    /*Coloca el menú debajo de la opción principal*/
+    left: 0;
+    /*Alinea el menú con el lado izquierdo*/
+    min-width: 180px;
+    /*Define un ancho mínimo*/
+    border-radius: 8px;
+    /*Redondea las esquinas*/
+    padding: 10px 0;
+    /*Agrega espacio arriba y abajo*/
+    list-style: none;
+    /*Quita los puntos de la lista*/
+    opacity: 0;
+    /*Lo hace invisible inicialmente*/
+    visibility: hidden;
+    /*Oculta el menú*/
+    transform: translateY(10px);
+    /*Lo mueve ligeramente hacia abajo*/
+    transition: all 0.3s ease;
+    /*Hace suave la aparición del menú*/
+    z-index: 100;
+    /*Hace que aparezca por encima de otros elementos*/
+    /*SE VE EN LOS MENÚS DESPLEGABLES:
     - Lentes Oftálmicos
     - Hombre
     - Mujer
     - Niños*/
 }
 
-.dropdown:hover .dropdown-menu { /*Hace visible el menú cuando pasamos el mouse*/
-    opacity: 1;                     /*Hace visible el menú*/
-    visibility: visible;            /*Permite que se vea*/
-    transform: translateY(0);       /*Lo devuelve a su posición normal*/
+.dropdown:hover .dropdown-menu {
+    /*Hace visible el menú cuando pasamos el mouse*/
+    opacity: 1;
+    /*Hace visible el menú*/
+    visibility: visible;
+    /*Permite que se vea*/
+    transform: translateY(0);
+    /*Lo devuelve a su posición normal*/
     /*SE VE CUANDO ABRIMOS UN MENÚ DESPLEGABLE*/
 }
 
-.dropdown-menu li a { /*Enlaces dentro del menú desplegable*/
-    display: block;         /*Hace que todo el espacio sea seleccionable*/
-    padding: 10px 20px;     /*Agrega espacio alrededor del texto*/
-    width: 100%;            /*Hace que ocupe todo el ancho disponible*/
-     /* SE VE EN LAS OPCIONES DEL MENÚ DESPLEGABLE */
+.dropdown-menu li a {
+    /*Enlaces dentro del menú desplegable*/
+    display: block;
+    /*Hace que todo el espacio sea seleccionable*/
+    padding: 10px 20px;
+    /*Agrega espacio alrededor del texto*/
+    width: 100%;
+    /*Hace que ocupe todo el ancho disponible*/
+    /* SE VE EN LAS OPCIONES DEL MENÚ DESPLEGABLE */
 }
 
-.dropdown-menu li a:hover { /*Efecto al pasar el mouse sobre una opción del desplegable*/
-    background-color: #293b53;      /*Cambia el fondo cuando pasamos el mouse*/
+.dropdown-menu li a:hover {
+    /*Efecto al pasar el mouse sobre una opción del desplegable*/
+    background-color: #293b53;
+    /*Cambia el fondo cuando pasamos el mouse*/
     /*SE VE EN CADA OPCIÓN DEL MENÚ DESPLEGABLE*/
 }
 
+
 /* ========================================= */
-/* 2.1 ACCESO A LA CUENTA*/
+/* 2.1 ACCESO A LA CUENTA                   */
 /* ========================================= */
 
 .cuenta-header {
-    display: flex;              /*Alinea el acceso a la cuenta*/
-    align-items: center;        /*Centra verticalmente el icono*/
-    margin-left: 15px;          /*Separa el icono del menú*/
+    display: flex;
+    /* Alinea el acceso a la cuenta */
+    align-items: center;
+    /* Centra verticalmente el icono */
+    margin-left: 15px;
+    /* Separa el icono del menú */
 }
 
 .btn-cuenta {
-    background: none;           /*Elimina el fondo del botón*/
-    border: none;               /*Elimina el borde del botón*/
-    cursor: pointer;            /*Muestra la mano al pasar el mouse*/
-    font-size: 30px;            /*Tamaño del icono*/
-    color: white;               /*Color blanco para combinar con el encabezado*/
-    padding: 5px 10px;          /*Espacio interno del botón*/
-    transition: 0.3s;           /*Suaviza el efecto al pasar el mouse*/
+    background: none;
+    /* Elimina el fondo del botón */
+    border: none;
+    /* Elimina el borde del botón */
+    cursor: pointer;
+    /* Muestra la mano al pasar el mouse */
+    font-size: 30px;
+    /* Tamaño del icono */
+    color: white;
+    /* Color blanco para combinar con el encabezado */
+    padding: 5px 10px;
+    /* Espacio interno del botón */
+    transition: 0.3s;
+    /* Suaviza el efecto al pasar el mouse */
 }
 
 .btn-cuenta:hover {
-    color: #c96c14;             /*Cambia al color naranja al pasar el mouse*/
-    transform: scale(1.1);      /*Aumenta ligeramente el tamaño*/
-}
-
-/* ========================================= */
-/* 2.2 VENTANAS DE INICIO DE SESIÓN Y REGISTRO */
-/* ========================================= */
-
-#ventanaLogin,
-#ventanaRegistro {
-    display: none;                  /*Oculta las ventanas al cargar la página*/
-    position: fixed;                /*Mantiene la ventana sobre toda la página*/
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgba(0, 0, 0, 0.6); /*Fondo oscuro transparente*/
-    justify-content: center;        /*Centra horizontalmente el contenido*/
-    align-items: center;            /*Centra verticalmente el contenido*/
-    z-index: 1000;                  /*Muestra la ventana por encima del resto*/
-}
-
-#ventanaLogin .modal-contenido,
-#ventanaRegistro .modal-contenido {
-    background-color: white;        /*Fondo blanco del formulario*/
-    padding: 30px;                  /*Espacio interno*/
-    border-radius: 10px;             /*Redondea las esquinas*/
-    width: 90%;
-    max-width: 420px;                /*Limita el ancho de la ventana*/
-    max-height: 90vh;                /*Evita que supere la altura de pantalla*/
-    overflow-y: auto;                /*Permite desplazarse si el contenido es largo*/
-}
-
-#ventanaLogin h2,
-#ventanaRegistro h2 {
-    color: #293b53;
-    text-align: center;
-    margin-bottom: 15px;
-}
-
-#ventanaLogin p,
-#ventanaRegistro p {
-    text-align: center;
-    margin: 15px 0;
-}
-
-#ventanaLogin form,
-#ventanaRegistro form {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-#ventanaLogin input,
-#ventanaRegistro input {
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-}
-
-#ventanaLogin button,
-#ventanaRegistro button {
-    padding: 10px;
-    background-color: #293b53;
-    color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-#ventanaLogin button:hover,
-#ventanaRegistro button:hover {
-    background-color: #c96c14;
-}
-
-#ventanaLogin a,
-#ventanaRegistro a {
     color: #c96c14;
-    text-decoration: none;
+    /* Cambia al color naranja al pasar el mouse */
+    transform: scale(1.1);
+    /* Aumenta ligeramente el tamaño */
 }
 
-#ventanaLogin a:hover,
-#ventanaRegistro a:hover {
-    text-decoration: underline;
+
+/* ========================================== */
+/* 2.2 CUENTA DE USUARIO - SALUDO Y CERRAR SESIÓN */
+/* ========================================== */
+
+/* CONTENEDOR DEL SALUDO Y BOTÓN */
+.cuenta-usuario {
+    display: flex;
+    /* Coloca el saludo y el botón en una fila */
+    align-items: center;
+    /* Centra los elementos verticalmente */
+    gap: 10px;
+    /* Separa el saludo del botón */
+}
+
+/* ICONO Y SALUDO DEL USUARIO */
+.cuenta-identidad {
+    display: flex;
+    /* Coloca el icono y el saludo en una fila */
+    align-items: center;
+    /* Centra ambos elementos verticalmente */
+    gap: 7px;
+    /* Separa el icono del saludo */
+}
+
+/* ICONO DE LA CUENTA */
+.cuenta-icono {
+    width: 25px;
+    /* Define el ancho del icono */
+    height: 25px;
+    /* Define la altura del icono */
+    stroke: white;
+    /* Coloca el icono en color blanco */
+    color: white;
+    /* Define el color del icono */
+    flex-shrink: 0;
+    /* Evita que el icono se reduzca */
+}
+
+/* SALUDO DEL USUARIO */
+.cuenta-saludo {
+    color: white !important;
+    /* Muestra el saludo en color blanco */
+    font-size: 0.9rem;
+    /* Define el tamaño del texto */
+    font-weight: bold;
+    /* Resalta el nombre del usuario */
+    opacity: 1;
+    /* Mantiene visible el texto */
+    visibility: visible;
+    /* Evita que el texto se oculte */
+    white-space: nowrap;
+    /* Evita que el saludo se divida */
+    text-transform: uppercase;
+    /* Convierte el saludo en mayúsculas */
+}
+
+/* BOTÓN CERRAR SESIÓN */
+.btn-cerrar-sesion {
+    display: flex;
+    /* Alinea el icono y el texto */
+    align-items: center;
+    /* Centra el contenido verticalmente */
+    justify-content: center;
+    /* Centra el contenido horizontalmente */
+    gap: 6px;
+    /* Separa el icono del texto */
+    background-color: white;
+    /* Coloca el fondo blanco */
+    color: #293b53;
+    /* Coloca el texto en azul oscuro */
+    border: none;
+    /* Elimina el borde */
+    border-radius: 20px;
+    /* Redondea los bordes */
+    padding: 8px 12px;
+    /* Define el espacio interno */
+    font-size: 0.72rem;
+    /* Define el tamaño del texto */
+    font-weight: 600;
+    /* Resalta ligeramente el texto */
+    text-transform: uppercase;
+    /* Convierte el texto en mayúsculas */
+    cursor: pointer;
+    /* Muestra la mano al pasar el cursor */
+    transition: all 0.3s ease;
+    /* Suaviza los efectos */
+}
+
+/* ICONO DEL BOTÓN CERRAR SESIÓN */
+.btn-cerrar-sesion svg {
+    width: 15px;
+    /* Define el ancho del icono */
+    height: 15px;
+    /* Define la altura del icono */
+    stroke: white;
+    /* Coloca el icono en color blanco */
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+.btn-cerrar-sesion:hover {
+    background-color: #e5eaf0;
+    /* Cambia ligeramente el fondo */
+    transform: translateY(-1px);
+    /* Eleva ligeramente el botón */
 }
 
 
 /* ========================================= */
 /* 3. CONTENIDO PRINCIPAL Y HOME             */
 /* ========================================= */
-.main-content { /*Contenedor principal de la página*/
-    flex: 1;                    /*Hace que el contenido ocupe el espacio disponible*/
-    max-width: 1200px;          /*Limita el ancho máximo*/
-    margin: 0 auto;             /*Centra el contenido horizontalmente*/
-    padding: 3rem 1.5rem;       /*Agrega espacio interno*/
-    width: 100%;                /*Hace que ocupe todo el ancho disponible*/
-     /*SE VE PRINCIPALMENTE EN:
+.main-content {
+    /*Contenedor principal de la página*/
+    flex: 1;
+    /*Hace que el contenido ocupe el espacio disponible*/
+    max-width: 1200px;
+    /*Limita el ancho máximo*/
+    margin: 0 auto;
+    /*Centra el contenido horizontalmente*/
+    padding: 3rem 1.5rem;
+    /*Agrega espacio interno*/
+    width: 100%;
+    /*Hace que ocupe todo el ancho disponible*/
+    /*SE VE PRINCIPALMENTE EN:
     - Página de Inicio
     - Contenido principal de las páginas*/
 }
 
-.main-content h2, .main-content h3 {/* Títulos dentro del contenido principal */
-    margin-bottom: 1rem;        /*Deja espacio debajo de los títulos*/
-    text-align: center;         /*Centra los títulos*/
+.main-content h2,
+.main-content h3 {
+    /* Títulos dentro del contenido principal */
+    margin-bottom: 1rem;
+    /*Deja espacio debajo de los títulos*/
+    text-align: center;
+    /*Centra los títulos*/
     /* SE VE EN LOS TÍTULOS DE LA PÁGINA PRINCIPAL */
 }
 
-.main-content p { /* Párrafos del contenido principal */
-    font-size: 1.1rem;              /*Aumenta el tamaño del texto*/
-    text-align: center;             /*Centra el texto*/
-    max-width: 800px;               /*Limita el ancho del parrafo*/
-    margin: 0 auto 2rem auto;       /*Centra el párrafo y deja espacio debajo*/
-    line-height: 1.6;               /*Aumenta la separación entre líneas*/
+.main-content p {
+    /* Párrafos del contenido principal */
+    font-size: 1.1rem;
+    /*Aumenta el tamaño del texto*/
+    text-align: center;
+    /*Centra el texto*/
+    max-width: 800px;
+    /*Limita el ancho del parrafo*/
+    margin: 0 auto 2rem auto;
+    /*Centra el párrafo y deja espacio debajo*/
+    line-height: 1.6;
+    /*Aumenta la separación entre líneas*/
     /*SE VE EN LOS TEXTOS DESCRIPTIVOS DE INICIO*/
 }
 
-.hero-container { /*Imágenes - Ajuste estético para equilibrar tamaños */
-    text-align: center;             /*Centra las imágenes*/
-    padding: 20px 0;                /*Deja espacio arriba y abajo*/
+.hero-container {
+    /*Imágenes - Ajuste estético para equilibrar tamaños */
+    text-align: center;
+    /*Centra las imágenes*/
+    padding: 20px 0;
+    /*Deja espacio arriba y abajo*/
     /*SE VE EN LA IMAGEN PRINCIPAL DE LA PÁGINA DE INICIO*/
 }
 
-.hero-img { 
-    max-width: 100%;                              /*Evita que la imagen salga del contenedor*/
-    width: 700px;                                 /* Tamaño máximo controlado para que no se vea gigante */
-    height: auto;                                 /* Mantiene la proporción */
-    max-height: 420px;                            /* Limita la altura */
-    object-fit: cover;                            /* Hace que la imagen cubra el espacio */
-    border-radius: 10px;                          /* Redondea las esquinas */
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08);    /* Agrega una sombra */
+.hero-img {
+    max-width: 100%;
+    /*Evita que la imagen salga del contenedor*/
+    width: 700px;
+    /* Tamaño máximo controlado para que no se vea gigante */
+    height: auto;
+    /* Mantiene la proporción */
+    max-height: 420px;
+    /* Limita la altura */
+    object-fit: cover;
+    /* Hace que la imagen cubra el espacio */
+    border-radius: 10px;
+    /* Redondea las esquinas */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    /* Agrega una sombra */
     /* SE VE EN LA IMAGEN PRINCIPAL DE INICIO */
 }
 
-.categorias-grid { /* Cuadrícula de Categorías */
-    display: grid;                              /* Organiza las tarjetas usando Grid */
-    grid-template-columns: repeat(3, 1fr);      /* Crea 3 columnas del mismo tamaño */
-    gap: 20px;                                  /* Deja espacio entre las tarjetas */
-    margin-top: 3rem;                           /* Deja espacio encima de las tarjetas */
+.categorias-grid {
+    /* Cuadrícula de Categorías */
+    display: grid;
+    /* Organiza las tarjetas usando Grid */
+    grid-template-columns: repeat(3, 1fr);
+    /* Crea 3 columnas del mismo tamaño */
+    gap: 20px;
+    /* Deja espacio entre las tarjetas */
+    margin-top: 3rem;
+    /* Deja espacio encima de las tarjetas */
     /*SE VE EN:
     LAS TARJETAS/CATEGORÍAS DE LA PÁGINA DE INICIO*/
 }
 
-.card { /* Tarjetas de categorías */
-    text-decoration: none;              /* Quita el subrayado */
-    color: inherit;                     /* Mantiene el color del elemento padre */
-    background-color: #f4f4f4;        /* Color de fondo */
-    border-radius: 10px;                /* Redondea las esquinas */
-    overflow: hidden;                   /* Oculta lo que salga de la tarjeta */
-    transition: transform 0.3s ease;    /* Hace suave el efecto de movimiento */
+.card {
+    /* Tarjetas de categorías */
+    text-decoration: none;
+    /* Quita el subrayado */
+    color: inherit;
+    /* Mantiene el color del elemento padre */
+    background-color: #f4f4f4;
+    /* Color de fondo */
+    border-radius: 10px;
+    /* Redondea las esquinas */
+    overflow: hidden;
+    /* Oculta lo que salga de la tarjeta */
+    transition: transform 0.3s ease;
+    /* Hace suave el efecto de movimiento */
     /* SE VE EN LAS TARJETAS DE INICIO Y SEDES */
 }
 
-.card:hover { /* Efecto al pasar el mouse sobre una tarjeta */
-    transform: scale(1.03);     /* Hace que la tarjeta aumente ligeramente de tamaño */
+.card:hover {
+    /* Efecto al pasar el mouse sobre una tarjeta */
+    transform: scale(1.03);
+    /* Hace que la tarjeta aumente ligeramente de tamaño */
 }
 
-.card img { /* Imagen de una tarjeta */
-    width: 100%;            /* La imagen ocupa todo el ancho */
-    height: 250px;          /* Define la altura */
-    object-fit: cover;      /* Ajusta la imagen sin deformarla */
-    display: block;         /* Evita espacios innecesarios */
+.card img {
+    /* Imagen de una tarjeta */
+    width: 100%;
+    /* La imagen ocupa todo el ancho */
+    height: 250px;
+    /* Define la altura */
+    object-fit: cover;
+    /* Ajusta la imagen sin deformarla */
+    display: block;
+    /* Evita espacios innecesarios */
     /* SE VE EN LAS TARJETAS DE INICIO Y SEDES */
 }
 
-.card-footer { /* Parte inferior de una tarjeta */
-    background-color: #334155;        /* Color de fondo */
-    padding: 15px;                      /* Espacio interno */
-    text-align: center;                 /* Centra el texto */
-     /* SE VE DEBAJO DE LAS IMÁGENES DE LAS TARJETAS */
+.card-footer {
+    /* Parte inferior de una tarjeta */
+    background-color: #334155;
+    /* Color de fondo */
+    padding: 15px;
+    /* Espacio interno */
+    text-align: center;
+    /* Centra el texto */
+    /* SE VE DEBAJO DE LAS IMÁGENES DE LAS TARJETAS */
 }
 
-.card-footer h4 { /* Título dentro de una tarjeta */
-    color: white;     /* Hace el título blanco */ 
-    margin: 0;          /* Elimina el margen */
-     /* SE VE EN LOS NOMBRES DE LAS CATEGORÍAS */
+.card-footer h4 {
+    /* Título dentro de una tarjeta */
+    color: white;
+    /* Hace el título blanco */
+    margin: 0;
+    /* Elimina el margen */
+    /* SE VE EN LOS NOMBRES DE LAS CATEGORÍAS */
 }
+
 .social-links {
-    display: flex;              /* Coloca los iconos uno al lado del otro */
-    gap: 12px;                  /* Deja espacio entre los iconos */
-    align-items: center;        /* Centra los iconos verticalmente */
-    margin-top: 10px;           /* Deja espacio encima de los iconos */
-     /* SE VE EN EL FOOTER:
+    display: flex;
+    /* Coloca los iconos uno al lado del otro */
+    gap: 12px;
+    /* Deja espacio entre los iconos */
+    align-items: center;
+    /* Centra los iconos verticalmente */
+    margin-top: 10px;
+    /* Deja espacio encima de los iconos */
+    /* SE VE EN EL FOOTER:
        FACEBOOK - INSTAGRAM - TIKTOK */
 }
 
 .social-links a {
-    display: inline-flex;             /* Permite centrar el icono dentro del círculo */
-    align-items: center;              /* Centra verticalmente */
-    justify-content: center;          /* Centra horizontalmente */
-    width: 36px;                      /* Define el ancho del círculo */
-    height: 36px;                     /* Define el alto del círculo */
-    min-width: 36px;                  /* Evita que el círculo se haga más pequeño */
-    min-height: 36px;                 /* Evita que el círculo se haga más pequeño */
-    border-radius: 50%;               /* Convierte el contenedor en un círculo */
-    background-color: white;        /* Pone fondo blanco */
-    border: 1px solid #ddd;         /* Agrega un borde gris */
-    overflow: hidden;                 /* Oculta cualquier parte que salga del círculo */
-    text-decoration: none;            /* Quita subrayados */
-    box-sizing: border-box;           /* Incluye borde y padding dentro del tamaño */
-    transition: transform 0.3s ease;  /* Hace suave el efecto hover */
+    display: inline-flex;
+    /* Permite centrar el icono dentro del círculo */
+    align-items: center;
+    /* Centra verticalmente */
+    justify-content: center;
+    /* Centra horizontalmente */
+    width: 36px;
+    /* Define el ancho del círculo */
+    height: 36px;
+    /* Define el alto del círculo */
+    min-width: 36px;
+    /* Evita que el círculo se haga más pequeño */
+    min-height: 36px;
+    /* Evita que el círculo se haga más pequeño */
+    border-radius: 50%;
+    /* Convierte el contenedor en un círculo */
+    background-color: white;
+    /* Pone fondo blanco */
+    border: 1px solid #ddd;
+    /* Agrega un borde gris */
+    overflow: hidden;
+    /* Oculta cualquier parte que salga del círculo */
+    text-decoration: none;
+    /* Quita subrayados */
+    box-sizing: border-box;
+    /* Incluye borde y padding dentro del tamaño */
+    transition: transform 0.3s ease;
+    /* Hace suave el efecto hover */
     /* SE VE EN LOS CÍRCULOS DE FACEBOOK, INSTAGRAM Y TIKTOK */
 }
 
 .social-links a img {
-    width: 100%;            /* La imagen ocupa el ancho disponible */
-    height: 100%;           /* La imagen ocupa el alto disponible */
-    object-fit: contain;    /* Mantiene la proporción del logo sin recortarlo de más */
-    display: block;         /* Evita espacios innecesarios */
+    width: 100%;
+    /* La imagen ocupa el ancho disponible */
+    height: 100%;
+    /* La imagen ocupa el alto disponible */
+    object-fit: contain;
+    /* Mantiene la proporción del logo sin recortarlo de más */
+    display: block;
+    /* Evita espacios innecesarios */
     /* SE VE EN LOS ICONOS DE FACEBOOK, INSTAGRAM Y TIKTOK */
 }
 
 .social-links a:hover {
-    transform: scale(1.1);      /* Agranda ligeramente el icono al pasar el mouse */
+    transform: scale(1.1);
+    /* Agranda ligeramente el icono al pasar el mouse */
     /* SE VE AL PASAR EL MOUSE SOBRE LOS ICONOS */
 }
 
@@ -366,21 +541,33 @@ body { /*estructura general de todas las página*/
 /* ========================================= */
 /* 4. TIENDA, CATÁLOGO Y FILTROS             */
 /* ========================================= */
-.promo-bar { /* Barra de promoción */
-    background-color: #33455c;        /* Color de fondo */
-    color: white;                     /* Color del texto */
-    text-align: center;                 /* Centra el texto */
-    padding: 8px;                       /* Agrega espacio alrededor */
-    font-size: 0.85rem;                 /* Tamaño del texto */
-    letter-spacing: 1px;                /* Separa un poco las letras */
+.promo-bar {
+    /* Barra de promoción */
+    background-color: #33455c;
+    /* Color de fondo */
+    color: white;
+    /* Color del texto */
+    text-align: center;
+    /* Centra el texto */
+    padding: 8px;
+    /* Agrega espacio alrededor */
+    font-size: 0.85rem;
+    /* Tamaño del texto */
+    letter-spacing: 1px;
+    /* Separa un poco las letras */
     /* SE VE EN LA BARRA DE PROMOCIÓN DE LAS PÁGINAS DE PRODUCTOS */
 }
 
-.store-content { /* Contenedor de las páginas de catálogo */
-    max-width: 1200px;          /* Limita el ancho máximo */
-    margin: 0 auto;             /* Centra el contenido */
-    padding: 2rem 1.5rem;       /* Agrega espacio interno */
-    width: 100%;                /* Ocupa todo el ancho disponible */
+.store-content {
+    /* Contenedor de las páginas de catálogo */
+    max-width: 1200px;
+    /* Limita el ancho máximo */
+    margin: 0 auto;
+    /* Centra el contenido */
+    padding: 2rem 1.5rem;
+    /* Agrega espacio interno */
+    width: 100%;
+    /* Ocupa todo el ancho disponible */
     /*SE VE EN:
     - Hombre
     - Mujer
@@ -388,246 +575,375 @@ body { /*estructura general de todas las página*/
     - Lentes de contacto*/
 }
 
-.breadcrumbs { /* Ruta de navegación */
-    font-size: 0.85rem;           /* Tamaño pequeño del texto */
-    color: #666;                /* Color gris */
-    margin-bottom: 2rem;          /* Deja espacio debajo */
+.breadcrumbs {
+    /* Ruta de navegación */
+    font-size: 0.85rem;
+    /* Tamaño pequeño del texto */
+    color: #666;
+    /* Color gris */
+    margin-bottom: 2rem;
+    /* Deja espacio debajo */
     /* SE VE EN LA PARTE SUPERIOR DE LOS CATÁLOGOS */
 }
 
 .breadcrumbs a {
-    color: #666;              /* Color gris del enlace */
-    text-decoration: none;      /* Quita el subrayado */
+    color: #666;
+    /* Color gris del enlace */
+    text-decoration: none;
+    /* Quita el subrayado */
 }
 
-.category-title { /* Título del catálogo */
-    font-size: 2.5rem;              /* Tamaño grande del título */
-    font-weight: 300;               /* Hace la letra más delgada */
-    letter-spacing: 2px;            /* Separa las letras */
-    margin-bottom: 2rem;            /* Deja espacio debajo */
-    text-transform: uppercase;      /* Convierte el título a mayúsculas */
+.category-title {
+    /* Título del catálogo */
+    font-size: 2.5rem;
+    /* Tamaño grande del título */
+    font-weight: 300;
+    /* Hace la letra más delgada */
+    letter-spacing: 2px;
+    /* Separa las letras */
+    margin-bottom: 2rem;
+    /* Deja espacio debajo */
+    text-transform: uppercase;
+    /* Convierte el título a mayúsculas */
     /*SE VE EN:
     - CATÁLOGO HOMBRE
     - CATÁLOGO MUJER
     - CATÁLOGO NIÑO*/
 }
 
-.store-toolbar { /* Barra de herramientas del catálogo */
-   display: flex;                       /* Coloca sus elementos en una fila */
-    justify-content: space-between;     /* Separa los elementos hacia los extremos */
-    align-items: center;                /* Los centra verticalmente */
-    border-top: 1px solid #eee;       /* Agrega una línea arriba */
-    border-bottom: 1px solid #eee;    /* Agrega una línea abajo */
-    padding: 1rem 0;                    /* Espacio arriba y abajo */
-    margin-bottom: 2rem;                /* Espacio debajo */
+.store-toolbar {
+    /* Barra de herramientas del catálogo */
+    display: flex;
+    /* Coloca sus elementos en una fila */
+    justify-content: space-between;
+    /* Separa los elementos hacia los extremos */
+    align-items: center;
+    /* Los centra verticalmente */
+    border-top: 1px solid #eee;
+    /* Agrega una línea arriba */
+    border-bottom: 1px solid #eee;
+    /* Agrega una línea abajo */
+    padding: 1rem 0;
+    /* Espacio arriba y abajo */
+    margin-bottom: 2rem;
+    /* Espacio debajo */
     /* SE VE EN LA PARTE SUPERIOR DE LOS CATÁLOGOS */
 }
 
-.product-count { /* Cantidad de productos */
-    font-size: 0.9rem;      /* Tamaño del texto */
-    color: #666;          /* Color gris */
-     /* SE VE DONDE SE INDICA LA CANTIDAD DE PRODUCTOS */
+.product-count {
+    /* Cantidad de productos */
+    font-size: 0.9rem;
+    /* Tamaño del texto */
+    color: #666;
+    /* Color gris */
+    /* SE VE DONDE SE INDICA LA CANTIDAD DE PRODUCTOS */
 }
 
-.sort-select { /* Selector para ordenar */
-    padding: 8px;                    /* Espacio interno */
-    border: none;                    /* Quita el borde */
-    background: transparent;         /* Fondo transparente */
-    color: #333;                   /* Color del texto */
-    cursor: pointer;                 /* Cambia el cursor al pasar encima */
+.sort-select {
+    /* Selector para ordenar */
+    padding: 8px;
+    /* Espacio interno */
+    border: none;
+    /* Quita el borde */
+    background: transparent;
+    /* Fondo transparente */
+    color: #333;
+    /* Color del texto */
+    cursor: pointer;
+    /* Cambia el cursor al pasar encima */
     /* SE VE EN EL SELECTOR DE ORDENAR PRODUCTOS */
 
 }
 
-.products-grid { /* Cuadrícula de productos */
-    display: grid;                                                      /* Organiza los productos en una cuadrícula */
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));       /* Crea columnas según el espacio disponible */
-    gap: 30px;                                                          /* Deja espacio entre productos */
-     /*SE VE EN:
+.products-grid {
+    /* Cuadrícula de productos */
+    display: grid;
+    /* Organiza los productos en una cuadrícula */
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    /* Crea columnas según el espacio disponible */
+    gap: 30px;
+    /* Deja espacio entre productos */
+    /*SE VE EN:
     HOMBRE
     MUJER
     NIÑO*/
 }
 
-.product-card { /* Tarjeta individual del producto */
-    background: white;                    /* Fondo blanco */
-    transition: box-shadow 0.3s ease;       /* Hace suave la sombra */
-    display: flex;                          /* Organiza el contenido con Flexbox */
-    flex-direction: column;                 /* Coloca imagen, información, etc. verticalmente */
-    height: 100%;                           /* Hace que ocupe toda la altura disponible */
+.product-card {
+    /* Tarjeta individual del producto */
+    background: white;
+    /* Fondo blanco */
+    transition: box-shadow 0.3s ease;
+    /* Hace suave la sombra */
+    display: flex;
+    /* Organiza el contenido con Flexbox */
+    flex-direction: column;
+    /* Coloca imagen, información, etc. verticalmente */
+    height: 100%;
+    /* Hace que ocupe toda la altura disponible */
     /* SE VE EN CADA PRODUCTO DE LOS CATÁLOGOS */
 }
 
-.product-card:hover { /* Efecto al pasar sobre un producto */
-    box-shadow: 0 4px 15px rgba(0,0,0,0.05);    /* Agrega una sombra al producto */
+.product-card:hover {
+    /* Efecto al pasar sobre un producto */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    /* Agrega una sombra al producto */
 }
 
-.product-image-container { /* Contenedor de la imagen del producto */
-    position: relative;               /* Permite posicionar elementos dentro */
-    background-color: #fcfcfc;        /* Fondo casi blanco */
-    padding: 40px 20px;               /* Espacio alrededor de la imagen */
-    text-align: center;               /* Centra la imagen */
-    border: 1px solid #f0f0f0;        /* Agrega un borde */
-    height: 320px;                    /* Define la altura */
-    display: flex;                    /* Organiza el contenido con Flexbox */
-    align-items: center;              /* Centra verticalmente */
-    justify-content: center;          /* Centra horizontalmente */
+.product-image-container {
+    /* Contenedor de la imagen del producto */
+    position: relative;
+    /* Permite posicionar elementos dentro */
+    background-color: #fcfcfc;
+    /* Fondo casi blanco */
+    padding: 40px 20px;
+    /* Espacio alrededor de la imagen */
+    text-align: center;
+    /* Centra la imagen */
+    border: 1px solid #f0f0f0;
+    /* Agrega un borde */
+    height: 320px;
+    /* Define la altura */
+    display: flex;
+    /* Organiza el contenido con Flexbox */
+    align-items: center;
+    /* Centra verticalmente */
+    justify-content: center;
+    /* Centra horizontalmente */
     /*SE VE EN CADA PRODUCTO DE:
     - HOMBRE
     - MUJER
     - NIÑO*/
 }
 
-.product-image-container img { /* Imagen de cada producto */
-    max-width: 100%;        /* Evita que la imagen se salga */
-    height: auto;           /* Mantiene la proporción */
+.product-image-container img {
+    /* Imagen de cada producto */
+    max-width: 100%;
+    /* Evita que la imagen se salga */
+    height: auto;
+    /* Mantiene la proporción */
     /* SE VE EN LAS IMÁGENES DE LOS PRODUCTOS */
 }
 
-.badge { /* Etiqueta del producto */
-    position: absolute;               /* Permite colocarla sobre la imagen */
-    top: 15px;                        /* La separa 15px desde arriba */
-    left: 50%;                        /* La coloca en el centro horizontal */
-    transform: translateX(-50%);      /* Corrige su posición para centrarla */
-    background-color: #f4f4f4;      /* Fondo gris claro */
-    padding: 4px 12px;                /* Espacio interno */
-    font-size: 0.7rem;                /* Texto pequeño */
-    letter-spacing: 1px;              /* Separa las letras */
-    color: #333;                    /* Color del texto */
-     /* SE VE EN LAS ETIQUETAS DE LOS PRODUCTOS */
+.badge {
+    /* Etiqueta del producto */
+    position: absolute;
+    /* Permite colocarla sobre la imagen */
+    top: 15px;
+    /* La separa 15px desde arriba */
+    left: 50%;
+    /* La coloca en el centro horizontal */
+    transform: translateX(-50%);
+    /* Corrige su posición para centrarla */
+    background-color: #f4f4f4;
+    /* Fondo gris claro */
+    padding: 4px 12px;
+    /* Espacio interno */
+    font-size: 0.7rem;
+    /* Texto pequeño */
+    letter-spacing: 1px;
+    /* Separa las letras */
+    color: #333;
+    /* Color del texto */
+    /* SE VE EN LAS ETIQUETAS DE LOS PRODUCTOS */
 }
 
-.btn-quick-add { /* Botón de agregar rápidamente */
-    width: 100%;                      /* Ocupa todo el ancho */
-    background-color: #33455c;        /* Fondo azul */
-    color: white;                     /* Texto blanco */
-    border: none;                     /* Quita el borde */
-    padding: 12px;                    /* Espacio interno */
-    position: absolute;               /* Lo coloca sobre el contenedor */
-    bottom: 0;                        /* Lo coloca abajo */
-    left: 0;                          /* Lo coloca desde el lado izquierdo */
-    opacity: 0;                       /* Lo mantiene oculto */
-    transition: opacity 0.3s ease;    /* Hace suave su aparición */
-    cursor: pointer;                  /* Cambia el cursor */
+.btn-quick-add {
+    /* Botón de agregar rápidamente */
+    width: 100%;
+    /* Ocupa todo el ancho */
+    background-color: #33455c;
+    /* Fondo azul */
+    color: white;
+    /* Texto blanco */
+    border: none;
+    /* Quita el borde */
+    padding: 12px;
+    /* Espacio interno */
+    position: absolute;
+    /* Lo coloca sobre el contenedor */
+    bottom: 0;
+    /* Lo coloca abajo */
+    left: 0;
+    /* Lo coloca desde el lado izquierdo */
+    opacity: 0;
+    /* Lo mantiene oculto */
+    transition: opacity 0.3s ease;
+    /* Hace suave su aparición */
+    cursor: pointer;
+    /* Cambia el cursor */
     /* SE VE EN EL BOTÓN DE AGREGAR DEL PRODUCTO */
 }
 
-.product-card:hover .btn-quick-add { /* Muestra el botón cuando pasamos sobre el producto */
-    opacity: 1;             /* Hace visible el botón */
+.product-card:hover .btn-quick-add {
+    /* Muestra el botón cuando pasamos sobre el producto */
+    opacity: 1;
+    /* Hace visible el botón */
     /* SE VE AL PASAR EL MOUSE SOBRE UN PRODUCTO */
 }
 
 .product-info {
-    padding: 15px 0;        /* Espacio alrededor de la información */
-    margin-top: auto;       /* Empuja la información hacia abajo */
+    padding: 15px 0;
+    /* Espacio alrededor de la información */
+    margin-top: auto;
+    /* Empuja la información hacia abajo */
     /* SE VE DEBAJO DE LAS IMÁGENES DE LOS PRODUCTOS */
 }
 
 .brand {
-    font-size: 0.8rem;          /* Tamaño pequeño */
-    font-weight: bold;          /* Hace el texto grueso */
-    letter-spacing: 1px;        /* Separa las letras */
-    margin-bottom: 5px;         /* Deja espacio debajo */
+    font-size: 0.8rem;
+    /* Tamaño pequeño */
+    font-weight: bold;
+    /* Hace el texto grueso */
+    letter-spacing: 1px;
+    /* Separa las letras */
+    margin-bottom: 5px;
+    /* Deja espacio debajo */
     /* SE VE EN LA MARCA: RAY-BAN, OAKLEY, GUCCI, ETC. */
 }
 
 .product-name {
-    font-size: 0.95rem;         /* Tamaño del nombre */
-    color: #444;              /* Color gris oscuro */
-    font-weight: normal;        /* Mantiene el texto normal */
-    margin-bottom: 8px;         /* Deja espacio debajo */
+    font-size: 0.95rem;
+    /* Tamaño del nombre */
+    color: #444;
+    /* Color gris oscuro */
+    font-weight: normal;
+    /* Mantiene el texto normal */
+    margin-bottom: 8px;
+    /* Deja espacio debajo */
     /* SE VE EN EL NOMBRE DEL MODELO DE CADA LENTE */
-} 
-
-.price {
-    font-weight: bold;      /* Hace el precio más grueso */
-    color: #000;          /* Color negro */
-    /* SE VE EN EL PRECIO DE CADA PRODUCTO */   
 }
 
-.btn-filter { /* Filtros de Productos */
-    padding: 8px 20px;                          /* Espacio interno */
-    background-color: #33455c;                /* Fondo azul */
-    color: white;                             /* Texto blanco */
-    border: none;                               /* Quita el borde */
-    cursor: pointer;                            /* Cambia el cursor */
-    font-size: 0.9rem;                          /* Tamaño del texto */
-    transition: background-color 0.3s ease;     /* Hace suave el cambio de color */
+.price {
+    font-weight: bold;
+    /* Hace el precio más grueso */
+    color: #000;
+    /* Color negro */
+    /* SE VE EN EL PRECIO DE CADA PRODUCTO */
+}
+
+.btn-filter {
+    /* Filtros de Productos */
+    padding: 8px 20px;
+    /* Espacio interno */
+    background-color: #33455c;
+    /* Fondo azul */
+    color: white;
+    /* Texto blanco */
+    border: none;
+    /* Quita el borde */
+    cursor: pointer;
+    /* Cambia el cursor */
+    font-size: 0.9rem;
+    /* Tamaño del texto */
+    transition: background-color 0.3s ease;
+    /* Hace suave el cambio de color */
     /* SE VE EN EL BOTÓN DE FILTROS */
 }
 
 .btn-filter:hover {
-    background-color: #293b53;      /* Cambia el fondo al pasar el mouse */
+    background-color: #293b53;
+    /* Cambia el fondo al pasar el mouse */
     /* SE VE AL PASAR EL MOUSE SOBRE EL BOTÓN DE FILTROS */
 }
 
 .filter-panel {
-    display: none;                      /* Oculta el panel inicialmente */
-    background-color: #f7f6f2;        /* Fondo claro */
-    border: 1px solid #ddd;           /* Borde gris */
-    padding: 25px;                      /* Espacio interno */
-    margin-bottom: 30px;                /* Espacio debajo */
+    display: none;
+    /* Oculta el panel inicialmente */
+    background-color: #f7f6f2;
+    /* Fondo claro */
+    border: 1px solid #ddd;
+    /* Borde gris */
+    padding: 25px;
+    /* Espacio interno */
+    margin-bottom: 30px;
+    /* Espacio debajo */
     /* SE VE EN EL PANEL DE FILTROS */
 }
 
 .filter-panel.active {
-    display: block;         /* Muestra el panel cuando tiene active */
+    display: block;
+    /* Muestra el panel cuando tiene active */
 }
 
 .filter-panel h3 {
-    margin-bottom: 20px;    /* Deja espacio debajo */
-    color: #33455c;       /* Color del título */
+    margin-bottom: 20px;
+    /* Deja espacio debajo */
+    color: #33455c;
+    /* Color del título */
 }
 
 .filter-group {
-    margin-bottom: 20px;    /* Separa cada grupo del filtro */
+    margin-bottom: 20px;
+    /* Separa cada grupo del filtro */
 }
 
 .filter-group label {
-    display: block;               /* Hace que la etiqueta ocupe una línea */
-    margin-bottom: 8px;           /* Deja espacio debajo */
-    font-size: 0.9rem;            /* Tamaño del texto */
-    color: #444;                /* Color gris */
+    display: block;
+    /* Hace que la etiqueta ocupe una línea */
+    margin-bottom: 8px;
+    /* Deja espacio debajo */
+    font-size: 0.9rem;
+    /* Tamaño del texto */
+    color: #444;
+    /* Color gris */
 }
 
 .filter-group select,
 .filter-group input {
-     width: 100%;                       /* Ocupan todo el ancho */
-    padding: 10px;                      /* Espacio interno */
-    border: 1px solid #ccc;           /* Borde gris */
-    background-color: white;          /* Fondo blanco */
+    width: 100%;
+    /* Ocupan todo el ancho */
+    padding: 10px;
+    /* Espacio interno */
+    border: 1px solid #ccc;
+    /* Borde gris */
+    background-color: white;
+    /* Fondo blanco */
 }
 
 .price-inputs {
-    display: grid;                      /* Usa una cuadrícula */
-    grid-template-columns: 1fr 1fr;     /* Crea dos columnas iguales */
-    gap: 15px;                          /* Deja espacio entre ellas */
+    display: grid;
+    /* Usa una cuadrícula */
+    grid-template-columns: 1fr 1fr;
+    /* Crea dos columnas iguales */
+    gap: 15px;
+    /* Deja espacio entre ellas */
 }
 
 .filter-buttons {
-    display: flex;      /* Coloca los botones en fila */
-    gap: 10px;          /* Separa los botones */
+    display: flex;
+    /* Coloca los botones en fila */
+    gap: 10px;
+    /* Separa los botones */
 }
 
 .btn-apply-filter,
 .btn-clear-filter {
-    padding: 10px 20px;               /* Espacio interno */
-    border: none;                     /* Quita el borde */
-    cursor: pointer;                  /* Cambia el cursor */
+    padding: 10px 20px;
+    /* Espacio interno */
+    border: none;
+    /* Quita el borde */
+    cursor: pointer;
+    /* Cambia el cursor */
 }
 
 .btn-apply-filter {
-    background-color: #33455c;      /* Fondo azul */
-    color: white;                   /* Texto blanco */
+    background-color: #33455c;
+    /* Fondo azul */
+    color: white;
+    /* Texto blanco */
 }
 
 .btn-clear-filter {
-    background-color: #ddd;         /* Fondo gris */
-    color: #333;                    /* Texto oscuro */
+    background-color: #ddd;
+    /* Fondo gris */
+    color: #333;
+    /* Texto oscuro */
 }
 
 .btn-apply-filter:hover {
-    background-color: #293b53;      /* Cambia el color al pasar el mouse */
+    background-color: #293b53;
+    /* Cambia el color al pasar el mouse */
 }
 
 
@@ -635,332 +951,505 @@ body { /*estructura general de todas las página*/
 /* 5. PÁGINAS ESPECÍFICAS                    */
 /* ========================================= */
 
-.sedes-centrado { /* Sección Sedes */
-    display: grid;                              /* Organiza las sedes en una cuadrícula */
-    grid-template-columns: repeat(2, 1fr);      /* Crea dos columnas iguales */
-    grid-template-rows: repeat(2, auto);        /* Crea dos filas */
-    gap: 30px;                                  /* Deja espacio entre las sedes */
-    max-width: 900px;                           /* Limita el ancho */
-    margin: 3rem auto;                          /* Centra el contenido y deja espacio arriba/abajo */
+.sedes-centrado {
+    /* Sección Sedes */
+    display: grid;
+    /* Organiza las sedes en una cuadrícula */
+    grid-template-columns: repeat(2, 1fr);
+    /* Crea dos columnas iguales */
+    grid-template-rows: repeat(2, auto);
+    /* Crea dos filas */
+    gap: 30px;
+    /* Deja espacio entre las sedes */
+    max-width: 900px;
+    /* Limita el ancho */
+    margin: 3rem auto;
+    /* Centra el contenido y deja espacio arriba/abajo */
     /* SE VE EN LA PÁGINA SEDES */
 }
 
 .sedes-centrado .card {
-    width: 100%;         /* Hace que cada tarjeta ocupe todo su espacio */
+    width: 100%;
+    /* Hace que cada tarjeta ocupe todo su espacio */
 }
 
 .sedes-centrado .card img {
-    height: 250px;          /* Define la altura de las imágenes */
-    object-fit: cover;      /* Ajusta la imagen sin deformarla */
+    height: 250px;
+    /* Define la altura de las imágenes */
+    object-fit: cover;
+    /* Ajusta la imagen sin deformarla */
 }
 
 .titulo-sedes {
-   font-size: 3rem;                   /* Hace grande el título */
-    margin-bottom: 1rem;              /* Deja espacio debajo */
-    text-align: center;               /* Centra el título */
+    font-size: 3rem;
+    /* Hace grande el título */
+    margin-bottom: 1rem;
+    /* Deja espacio debajo */
+    text-align: center;
+    /* Centra el título */
     /* SE VE EN EL TÍTULO "NUESTRAS SEDES" */
 }
 
-.product-detail-page { /* Vista de Detalle de Producto */
-    max-width: 1300px;                 /* Limita el ancho máximo */
-    margin: 0 auto;                    /* Centra el contenido */
-    padding: 2rem;                     /* Deja espacio alrededor */
-    font-family: Arial, sans-serif;    /* Usa Arial */
-    color: #333;                     /* Define el color del texto */
-     /*SE VE EN:
+.product-detail-page {
+    /* Vista de Detalle de Producto */
+    max-width: 1300px;
+    /* Limita el ancho máximo */
+    margin: 0 auto;
+    /* Centra el contenido */
+    padding: 2rem;
+    /* Deja espacio alrededor */
+    font-family: Arial, sans-serif;
+    /* Usa Arial */
+    color: #333;
+    /* Define el color del texto */
+    /*SE VE EN:
     - Detalles Hombre
     - Detalles Mujer
     - Detalles Niño*/
 }
 
 .product-top-grid {
-   display: grid;                      /* Organiza la parte superior en columnas */
-    grid-template-columns: 1.2fr 1fr;  /* Crea dos columnas */
-    gap: 3rem;                         /* Deja espacio entre columnas */
-    margin-bottom: 4rem;               /* Deja espacio debajo */
-     /* SE VE EN LA PARTE SUPERIOR DE CADA DETALLE */
+    display: grid;
+    /* Organiza la parte superior en columnas */
+    grid-template-columns: 1.2fr 1fr;
+    /* Crea dos columnas */
+    gap: 3rem;
+    /* Deja espacio entre columnas */
+    margin-bottom: 4rem;
+    /* Deja espacio debajo */
+    /* SE VE EN LA PARTE SUPERIOR DE CADA DETALLE */
 }
 
 .gallery-section {
-    position: relative;        /* Permite posicionar elementos dentro */
+    position: relative;
+    /* Permite posicionar elementos dentro */
     /* SE VE EN LA GALERÍA DE IMÁGENES DEL PRODUCTO */
 }
 
 .gallery-header {
-    display: flex;                     /* Organiza los elementos en fila */
-    justify-content: space-between;    /* Los separa hacia los extremos */
-    align-items: center;               /* Los centra verticalmente */
-    position: absolute;                /* Lo coloca sobre la galería */
-    width: 100%;                       /* Ocupa todo el ancho */
-    top: 0;                            /* Lo coloca arriba */
-    padding: 1rem;                     /* Agrega espacio */
+    display: flex;
+    /* Organiza los elementos en fila */
+    justify-content: space-between;
+    /* Los separa hacia los extremos */
+    align-items: center;
+    /* Los centra verticalmente */
+    position: absolute;
+    /* Lo coloca sobre la galería */
+    width: 100%;
+    /* Ocupa todo el ancho */
+    top: 0;
+    /* Lo coloca arriba */
+    padding: 1rem;
+    /* Agrega espacio */
     /* SE VE EN LA PARTE SUPERIOR DE LA GALERÍA */
 }
 
 .gallery-brand {
-    font-family: 'Times New Roman', serif;  /* Cambia la fuente */
-    letter-spacing: 4px;                    /* Separa las letras */
-    font-size: 1.5rem;                      /* Aumenta el tamaño */
-     /* SE VE EN EL NOMBRE DE LA MARCA EN EL DETALLE */
+    font-family: 'Times New Roman', serif;
+    /* Cambia la fuente */
+    letter-spacing: 4px;
+    /* Separa las letras */
+    font-size: 1.5rem;
+    /* Aumenta el tamaño */
+    /* SE VE EN EL NOMBRE DE LA MARCA EN EL DETALLE */
 }
 
 .btn-try-model {
-    background-color: #666;         /* Fondo gris */
-    color: white;                   /* Texto blanco */
-    border: none;                     /* Quita el borde */
-    padding: 8px 20px;                /* Espacio interno */
-    border-radius: 20px;              /* Redondea el botón */
-    font-size: 0.8rem;                /* Tamaño del texto */
-    cursor: pointer;                  /* Cambia el cursor */
+    background-color: #666;
+    /* Fondo gris */
+    color: white;
+    /* Texto blanco */
+    border: none;
+    /* Quita el borde */
+    padding: 8px 20px;
+    /* Espacio interno */
+    border-radius: 20px;
+    /* Redondea el botón */
+    font-size: 0.8rem;
+    /* Tamaño del texto */
+    cursor: pointer;
+    /* Cambia el cursor */
     /* BOTÓN DE PROBAR MODELO, SI APARECE EN EL DETALLE */
 }
 
 .gallery-main {
-    display: flex;                    /* Organiza la galería usando Flexbox */
-    align-items: center;              /* Centra verticalmente */
-    height: 500px;                    /* Define la altura de la galería */
-    background-color: #fcfcfc;      /* Fondo casi blanco */
-    border: 1px solid #f0f0f0;      /* Borde */
+    display: flex;
+    /* Organiza la galería usando Flexbox */
+    align-items: center;
+    /* Centra verticalmente */
+    height: 500px;
+    /* Define la altura de la galería */
+    background-color: #fcfcfc;
+    /* Fondo casi blanco */
+    border: 1px solid #f0f0f0;
+    /* Borde */
     /* SE VE EN EL CUADRO PRINCIPAL DE IMAGEN */
 }
 
 .gallery-thumbnails {
-    display: flex;                     /* Organiza las miniaturas */
-    flex-direction: column;            /* Las coloca una debajo de otra */
-    align-items: center;               /* Las centra */
-    gap: 15px;                         /* Deja espacio entre ellas */
-    padding: 0 20px;                   /* Espacio a los lados */
+    display: flex;
+    /* Organiza las miniaturas */
+    flex-direction: column;
+    /* Las coloca una debajo de otra */
+    align-items: center;
+    /* Las centra */
+    gap: 15px;
+    /* Deja espacio entre ellas */
+    padding: 0 20px;
+    /* Espacio a los lados */
     /* SE VE AL LADO DE LA IMAGEN PRINCIPAL */
 }
 
 .thumb-nav {
-    background: none;                 /* Quita el fondo */
-    border: none;                     /* Quita el borde */
-    font-size: 1.2rem;                /* Tamaño de la flecha */
-    cursor: pointer;                  /* Cambia el cursor */
-    color: #999;                    /* Color gris */
+    background: none;
+    /* Quita el fondo */
+    border: none;
+    /* Quita el borde */
+    font-size: 1.2rem;
+    /* Tamaño de la flecha */
+    cursor: pointer;
+    /* Cambia el cursor */
+    color: #999;
+    /* Color gris */
     /* SE VE EN LAS FLECHAS DE LA GALERÍA */
 }
 
 .dot {
-     width: 10px;                     /* Ancho del punto */
-    height: 10px;                     /* Alto del punto */
-    border-radius: 50%;               /* Lo convierte en círculo */
-    border: 1px solid #333;         /* Agrega borde */
+    width: 10px;
+    /* Ancho del punto */
+    height: 10px;
+    /* Alto del punto */
+    border-radius: 50%;
+    /* Lo convierte en círculo */
+    border: 1px solid #333;
+    /* Agrega borde */
     /* SE VE EN LOS PUNTOS DE LA GALERÍA */
 }
 
 .dot.active {
-    background-color: #333;     /* Rellena el punto seleccionado */
+    background-color: #333;
+    /* Rellena el punto seleccionado */
 }
 
 .main-image {
-    width: 80%;                 /* Define el ancho de la imagen */
-    object-fit: contain;        /* Mantiene la imagen completa */
-    margin: 0 auto;             /* Centra la imagen */
+    width: 80%;
+    /* Define el ancho de la imagen */
+    object-fit: contain;
+    /* Mantiene la imagen completa */
+    margin: 0 auto;
+    /* Centra la imagen */
     /* SE VE EN LA IMAGEN PRINCIPAL DEL PRODUCTO */
 }
 
 .purchase-section {
-    padding-top: 1rem;  /* Agrega espacio arriba */
+    padding-top: 1rem;
+    /* Agrega espacio arriba */
     /* SE VE AL LADO DERECHO DE LA IMAGEN DEL PRODUCTO */
 }
 
 .product-brand {
-    font-size: 1.2rem;                /* Tamaño de la marca */
-    letter-spacing: 2px;              /* Separa las letras */
-    margin-bottom: 5px;               /* Espacio debajo */
-    text-transform: uppercase;        /* Convierte a mayúsculas */
+    font-size: 1.2rem;
+    /* Tamaño de la marca */
+    letter-spacing: 2px;
+    /* Separa las letras */
+    margin-bottom: 5px;
+    /* Espacio debajo */
+    text-transform: uppercase;
+    /* Convierte a mayúsculas */
     /* SE VE EN LA MARCA DEL PRODUCTO */
 }
 
 .product-sku {
-    color: #666;                    /* Color gris */
-    font-size: 0.9rem;                /* Tamaño pequeño */
-    margin-bottom: 1.5rem;            /* Espacio debajo */
+    color: #666;
+    /* Color gris */
+    font-size: 0.9rem;
+    /* Tamaño pequeño */
+    margin-bottom: 1.5rem;
+    /* Espacio debajo */
     /* SE VE EN EL CÓDIGO/SKU DEL PRODUCTO */
 }
 
 .promos-container p {
-    font-size: 0.9rem;          /* Tamaño del texto */
-    margin-bottom: 8px;         /* Espacio debajo */
-     /* SE VE EN LA INFORMACIÓN DE PROMOCIONES */
+    font-size: 0.9rem;
+    /* Tamaño del texto */
+    margin-bottom: 8px;
+    /* Espacio debajo */
+    /* SE VE EN LA INFORMACIÓN DE PROMOCIONES */
 }
 
 .promo-tag {
-    display: inline-block;            /* Permite controlar tamaño y posición */
-    background-color: #f4f4f4;      /* Fondo gris claro */
-    padding: 5px 10px;                /* Espacio interno */
-    font-size: 0.75rem;               /* Texto pequeño */
-    margin-right: 10px;               /* Espacio a la derecha */
-    margin-bottom: 15px;              /* Espacio debajo */
-    border-radius: 3px;               /* Redondea las esquinas */
+    display: inline-block;
+    /* Permite controlar tamaño y posición */
+    background-color: #f4f4f4;
+    /* Fondo gris claro */
+    padding: 5px 10px;
+    /* Espacio interno */
+    font-size: 0.75rem;
+    /* Texto pequeño */
+    margin-right: 10px;
+    /* Espacio a la derecha */
+    margin-bottom: 15px;
+    /* Espacio debajo */
+    border-radius: 3px;
+    /* Redondea las esquinas */
     /* SE VE EN LAS ETIQUETAS DE PROMOCIONES */
 }
 
 .benefits-list {
-    list-style: none;                   /* Quita los puntos de la lista */
-    padding: 1.5rem 0;                  /* Espacio arriba y abajo */
-    border-top: 1px solid #ddd;       /* Línea superior */
-    border-bottom: 1px solid #ddd;    /* Línea inferior */
-    margin-bottom: 1.5rem;              /* Espacio debajo */
-     /* SE VE EN LA LISTA DE BENEFICIOS DEL PRODUCTO */
+    list-style: none;
+    /* Quita los puntos de la lista */
+    padding: 1.5rem 0;
+    /* Espacio arriba y abajo */
+    border-top: 1px solid #ddd;
+    /* Línea superior */
+    border-bottom: 1px solid #ddd;
+    /* Línea inferior */
+    margin-bottom: 1.5rem;
+    /* Espacio debajo */
+    /* SE VE EN LA LISTA DE BENEFICIOS DEL PRODUCTO */
 }
 
 .benefits-list li {
-    display: flex;                    /* Organiza el contenido en fila */
-    align-items: flex-start;          /* Alinea arriba */
-    gap: 15px;                        /* Separa los elementos */
-    margin-bottom: 1.2rem;            /* Espacio entre beneficios */
-    font-size: 0.85rem;               /* Tamaño del texto */
-    color: #555;                    /* Color gris */
-    line-height: 1.4;                 /* Separación entre líneas */
+    display: flex;
+    /* Organiza el contenido en fila */
+    align-items: flex-start;
+    /* Alinea arriba */
+    gap: 15px;
+    /* Separa los elementos */
+    margin-bottom: 1.2rem;
+    /* Espacio entre beneficios */
+    font-size: 0.85rem;
+    /* Tamaño del texto */
+    color: #555;
+    /* Color gris */
+    line-height: 1.4;
+    /* Separación entre líneas */
 }
 
 .benefits-list li:last-child {
-    margin-bottom: 0;        /* Quita el espacio del último elemento */
+    margin-bottom: 0;
+    /* Quita el espacio del último elemento */
 }
 
 .benefits-list a {
-    color: #333;                  /* Color del enlace */
-    text-decoration: underline;     /* Subraya el enlace */
+    color: #333;
+    /* Color del enlace */
+    text-decoration: underline;
+    /* Subraya el enlace */
 }
 
 .price-container {
-    display: flex;                    /* Coloca etiqueta y precio en fila */
-    justify-content: space-between;   /* Los separa hacia los extremos */
-    align-items: center;              /* Los centra verticalmente */
-    margin-bottom: 5px;               /* Espacio debajo */
+    display: flex;
+    /* Coloca etiqueta y precio en fila */
+    justify-content: space-between;
+    /* Los separa hacia los extremos */
+    align-items: center;
+    /* Los centra verticalmente */
+    margin-bottom: 5px;
+    /* Espacio debajo */
     /* SE VE EN LA ZONA DEL PRECIO */
 }
 
 .price-label {
-    font-size: 1rem;            /* Tamaño del texto */
-    letter-spacing: 1px;        /* Separa las letras */
+    font-size: 1rem;
+    /* Tamaño del texto */
+    letter-spacing: 1px;
+    /* Separa las letras */
 }
 
 .price-value {
-    font-size: 1.4rem;          /* Hace más grande el precio */
-    font-weight: bold;          /* Hace el precio más grueso */
+    font-size: 1.4rem;
+    /* Hace más grande el precio */
+    font-weight: bold;
+    /* Hace el precio más grueso */
 }
 
 .installments {
-    text-align: right;                /* Alinea el texto a la derecha */
-    font-size: 0.75rem;               /* Tamaño pequeño */
-    color: #666;                    /* Color gris */
-    margin-bottom: 15px;              /* Espacio debajo */
+    text-align: right;
+    /* Alinea el texto a la derecha */
+    font-size: 0.75rem;
+    /* Tamaño pequeño */
+    color: #666;
+    /* Color gris */
+    margin-bottom: 15px;
+    /* Espacio debajo */
 }
 
 .payment-methods {
-    text-align: right;              /* Alinea los métodos a la derecha */
-    margin-bottom: 20px;            /* Espacio debajo */
+    text-align: right;
+    /* Alinea los métodos a la derecha */
+    margin-bottom: 20px;
+    /* Espacio debajo */
 }
 
 .pay-icon {
-    display: inline-block;            /* Permite colocarlos uno al lado del otro */
-    background: #f4f4f4;            /* Fondo gris claro */
-    padding: 5px 10px;                /* Espacio interno */
-    border-radius: 4px;               /* Redondea las esquinas */
-    font-size: 0.8rem;                /* Tamaño del texto */
-    margin-left: 5px;                 /* Espacio a la izquierda */
-     /* SE VE EN LOS MÉTODOS DE PAGO */
+    display: inline-block;
+    /* Permite colocarlos uno al lado del otro */
+    background: #f4f4f4;
+    /* Fondo gris claro */
+    padding: 5px 10px;
+    /* Espacio interno */
+    border-radius: 4px;
+    /* Redondea las esquinas */
+    font-size: 0.8rem;
+    /* Tamaño del texto */
+    margin-left: 5px;
+    /* Espacio a la izquierda */
+    /* SE VE EN LOS MÉTODOS DE PAGO */
 }
 
 .btn-select-lenses {
-    width: 100%;                      /* Ocupa todo el ancho */
-    background-color: #334155;      /* Fondo azul */
-    color: white;                   /* Texto blanco */
-    border: none;                     /* Quita el borde */
-    padding: 18px;                    /* Hace el botón más grande */
-    font-size: 1rem;                  /* Tamaño del texto */
-    font-weight: bold;                /* Texto en negrita */
-    letter-spacing: 1px;              /* Separa las letras */
-    cursor: pointer;                  /* Cambia el cursor */
-    border-radius: 4px;               /* Redondea las esquinas */
+    width: 100%;
+    /* Ocupa todo el ancho */
+    background-color: #334155;
+    /* Fondo azul */
+    color: white;
+    /* Texto blanco */
+    border: none;
+    /* Quita el borde */
+    padding: 18px;
+    /* Hace el botón más grande */
+    font-size: 1rem;
+    /* Tamaño del texto */
+    font-weight: bold;
+    /* Texto en negrita */
+    letter-spacing: 1px;
+    /* Separa las letras */
+    cursor: pointer;
+    /* Cambia el cursor */
+    border-radius: 4px;
+    /* Redondea las esquinas */
     /* SE VE EN EL BOTÓN PRINCIPAL DE COMPRA/SELECCIÓN */
 }
 
 .product-bottom-grid {
-    display: grid;                          /* Organiza el contenido en columnas */
-    grid-template-columns: 1fr 2.5fr;       /* Primera columna pequeña y segunda grande */
-    gap: 3rem;                              /* Espacio entre columnas */
-    background-color: #faf9f6;            /* Fondo claro */
-    padding: 4rem;                          /* Espacio interno */
-    border-top: 1px solid #eee;           /* Línea superior */
+    display: grid;
+    /* Organiza el contenido en columnas */
+    grid-template-columns: 1fr 2.5fr;
+    /* Primera columna pequeña y segunda grande */
+    gap: 3rem;
+    /* Espacio entre columnas */
+    background-color: #faf9f6;
+    /* Fondo claro */
+    padding: 4rem;
+    /* Espacio interno */
+    border-top: 1px solid #eee;
+    /* Línea superior */
     /* SE VE DEBAJO DE LA INFORMACIÓN PRINCIPAL DEL PRODUCTO */
 }
 
 .section-title {
-    font-family: 'Times New Roman', serif;      /* Usa otra fuente */
-    font-weight: normal;                        /* Texto normal */
-    font-size: 2rem;                            /* Tamaño grande */
+    font-family: 'Times New Roman', serif;
+    /* Usa otra fuente */
+    font-weight: normal;
+    /* Texto normal */
+    font-size: 2rem;
+    /* Tamaño grande */
     /* SE VE EN LOS TÍTULOS DE LA INFORMACIÓN DEL PRODUCTO */
 }
 
 .detail-accordion {
-    border-bottom: 1px solid #ddd;    /* Línea inferior */
-    padding-bottom: 1.5rem;             /* Espacio debajo */
-    margin-bottom: 1.5rem;              /* Espacio entre secciones */
+    border-bottom: 1px solid #ddd;
+    /* Línea inferior */
+    padding-bottom: 1.5rem;
+    /* Espacio debajo */
+    margin-bottom: 1.5rem;
+    /* Espacio entre secciones */
     /* SE VE EN LAS SECCIONES DE INFORMACIÓN DEL DETALLE */
 }
 
 .detail-accordion.border-none {
-    border-bottom: none;        /* Quita la línea inferior cuando se necesita */
+    border-bottom: none;
+    /* Quita la línea inferior cuando se necesita */
 }
 
 .accordion-header {
-    display: flex;                    /* Organiza los elementos en fila */
-    justify-content: space-between;   /* Los separa */
-    align-items: center;              /* Los centra verticalmente */
-    margin-bottom: 1.5rem;            /* Espacio debajo */
+    display: flex;
+    /* Organiza los elementos en fila */
+    justify-content: space-between;
+    /* Los separa */
+    align-items: center;
+    /* Los centra verticalmente */
+    margin-bottom: 1.5rem;
+    /* Espacio debajo */
 }
 
 .accordion-header h3 {
-    font-size: 1.1rem;          /* Tamaño del título */
-    font-weight: normal;        /* No lo pone en negrita */
+    font-size: 1.1rem;
+    /* Tamaño del título */
+    font-weight: normal;
+    /* No lo pone en negrita */
 }
 
-.specs-grid, .measurements-grid {
-    display: grid;                                  /* Organiza la información en columnas */
-    grid-template-columns: repeat(4, 1fr);          /* Crea cuatro columnas */
-    font-size: 0.9rem;                              /* Tamaño del texto */
-    color: #555;                                  /* Color gris */
-    line-height: 1.5;                               /* Separación entre líneas */
+.specs-grid,
+.measurements-grid {
+    display: grid;
+    /* Organiza la información en columnas */
+    grid-template-columns: repeat(4, 1fr);
+    /* Crea cuatro columnas */
+    font-size: 0.9rem;
+    /* Tamaño del texto */
+    color: #555;
+    /* Color gris */
+    line-height: 1.5;
+    /* Separación entre líneas */
     /* SE VE EN LAS ESPECIFICACIONES DEL PRODUCTO */
 }
 
 .measurements-grid {
-    grid-template-columns: repeat(3, 1fr);      /* Cambia a tres columnas para las medidas */
+    grid-template-columns: repeat(3, 1fr);
+    /* Cambia a tres columnas para las medidas */
 }
 
 .text-block {
-    font-size: 0.9rem;                /* Tamaño del texto */
-    color: #555;                    /* Color gris */
-    line-height: 1.6;                 /* Separación entre líneas */
-    text-align: justify;              /* Alinea el texto a ambos lados */
+    font-size: 0.9rem;
+    /* Tamaño del texto */
+    color: #555;
+    /* Color gris */
+    line-height: 1.6;
+    /* Separación entre líneas */
+    text-align: justify;
+    /* Alinea el texto a ambos lados */
     /* SE VE EN LAS DESCRIPCIONES DE LOS PRODUCTOS */
 }
 
-.back-link-container { /* Botón de retroceso */
-    margin-bottom: 2rem;            /* Deja espacio debajo */
+.back-link-container {
+    /* Botón de retroceso */
+    margin-bottom: 2rem;
+    /* Deja espacio debajo */
 }
 
 .btn-back-cool {
-    display: inline-flex;                                 /* Permite organizar el texto y la flecha */
-    align-items: center;                                  /* Centra verticalmente */
-    gap: 10px;                                            /* Separa la flecha del texto */
-    padding: 10px 22px;                                   /* Espacio dentro del botón */
-    background-color: #ffffff;                          /* Fondo blanco */
-    color: #334155;                                     /* Color del texto */
-    text-decoration: none;                                /* Quita el subrayado */
-    font-size: 0.85rem;                                   /* Tamaño del texto */
-    font-weight: bold;                                    /* Texto en negrita */
-    text-transform: uppercase;                            /* Convierte el texto a mayúsculas */
-    letter-spacing: 1px;                                  /* Separa las letras */
-    border-radius: 30px;                                  /* Hace el botón redondeado */
-    border: 1px solid #e2e8f0;                          /* Agrega borde */
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);    /* Hace suave el cambio al pasar el mouse */
-    box-shadow: 0 2px 5px rgba(0,0,0,0.03);             /* Agrega una sombra suave */
+    display: inline-flex;
+    /* Permite organizar el texto y la flecha */
+    align-items: center;
+    /* Centra verticalmente */
+    gap: 10px;
+    /* Separa la flecha del texto */
+    padding: 10px 22px;
+    /* Espacio dentro del botón */
+    background-color: #ffffff;
+    /* Fondo blanco */
+    color: #334155;
+    /* Color del texto */
+    text-decoration: none;
+    /* Quita el subrayado */
+    font-size: 0.85rem;
+    /* Tamaño del texto */
+    font-weight: bold;
+    /* Texto en negrita */
+    text-transform: uppercase;
+    /* Convierte el texto a mayúsculas */
+    letter-spacing: 1px;
+    /* Separa las letras */
+    border-radius: 30px;
+    /* Hace el botón redondeado */
+    border: 1px solid #e2e8f0;
+    /* Agrega borde */
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    /* Hace suave el cambio al pasar el mouse */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+    /* Agrega una sombra suave */
     /*SE VE EN LOS DETALLES DE:
     - HOMBRE
     - MUJER
@@ -969,64 +1458,93 @@ body { /*estructura general de todas las página*/
 }
 
 .btn-back-cool .icon-arrow {
-    font-size: 1.2rem;                /* Aumenta el tamaño de la flecha */
-    transition: transform 0.3s ease;  /* Hace suave el movimiento de la flecha */
+    font-size: 1.2rem;
+    /* Aumenta el tamaño de la flecha */
+    transition: transform 0.3s ease;
+    /* Hace suave el movimiento de la flecha */
 }
 
 .btn-back-cool:hover {
-    background-color: #1a2b4c;                      /* Cambia el fondo al pasar el mouse */
-    color: #ffffff;                                 /* Cambia el texto a blanco */
-    border-color: #1a2b4c;                          /* Cambia el color del borde */
-    box-shadow: 0 6px 15px rgba(26, 43, 76, 0.2);   /* Aumenta la sombra */
-    transform: translateY(-2px);                      /* Mueve ligeramente el botón hacia arriba */
+    background-color: #1a2b4c;
+    /* Cambia el fondo al pasar el mouse */
+    color: #ffffff;
+    /* Cambia el texto a blanco */
+    border-color: #1a2b4c;
+    /* Cambia el color del borde */
+    box-shadow: 0 6px 15px rgba(26, 43, 76, 0.2);
+    /* Aumenta la sombra */
+    transform: translateY(-2px);
+    /* Mueve ligeramente el botón hacia arriba */
 }
 
 .btn-back-cool:hover .icon-arrow {
-    transform: translateX(-4px);        /* Mueve la flecha hacia la izquierda */
+    transform: translateX(-4px);
+    /* Mueve la flecha hacia la izquierda */
     /* SE VE CUANDO PASAMOS EL MOUSE SOBRE "VOLVER AL CATÁLOGO" */
 }
 
-.specs-table { /* Tablas de especificaciones */
-    width: 100%;                       /* Ocupa todo el ancho disponible */
-    border-collapse: collapse;         /* Une los bordes de las celdas */
-    margin-top: 10px;                  /* Deja espacio arriba */
-    font-size: 0.9rem;                 /* Tamaño del texto */
-    text-align: left;                  /* Alinea el texto a la izquierda */
-    color: #555;                       /* Color gris */
+.specs-table {
+    /* Tablas de especificaciones */
+    width: 100%;
+    /* Ocupa todo el ancho disponible */
+    border-collapse: collapse;
+    /* Une los bordes de las celdas */
+    margin-top: 10px;
+    /* Deja espacio arriba */
+    font-size: 0.9rem;
+    /* Tamaño del texto */
+    text-align: left;
+    /* Alinea el texto a la izquierda */
+    color: #555;
+    /* Color gris */
     /* SE VE EN LAS TABLAS DE ESPECIFICACIONES */
 }
 
-.specs-table th, 
+.specs-table th,
 .specs-table td {
-    padding: 10px 12px;                /* Espacio dentro de cada celda */
-    border-bottom: 1px solid #e0e0e0;  /* Línea debajo de cada fila */
+    padding: 10px 12px;
+    /* Espacio dentro de cada celda */
+    border-bottom: 1px solid #e0e0e0;
+    /* Línea debajo de cada fila */
 }
 
 .specs-table thead th {
-    background-color: #33455c;       /* Fondo azul del encabezado */
-    color: white;                    /* Texto blanco */
-    font-weight: bold;                 /* Texto en negrita */
-    letter-spacing: 0.5px;             /* Separa las letras */
+    background-color: #33455c;
+    /* Fondo azul del encabezado */
+    color: white;
+    /* Texto blanco */
+    font-weight: bold;
+    /* Texto en negrita */
+    letter-spacing: 0.5px;
+    /* Separa las letras */
 }
 
 .specs-table tbody tr:nth-child(even) {
-    background-color: #f2f2f2;      /* Color para filas pares */
+    background-color: #f2f2f2;
+    /* Color para filas pares */
 }
 
 .specs-table tbody tr:nth-child(odd) {
-    background-color: #ffffff;      /* Color para filas impares */
+    background-color: #ffffff;
+    /* Color para filas impares */
 }
 
 .specs-table tbody tr:hover {
-    background-color: #e9ecef;      /* Cambia el fondo al pasar el mouse */
+    background-color: #e9ecef;
+    /* Cambia el fondo al pasar el mouse */
 }
 
 .specs-table tfoot td {
-    background-color: #f7f6f2;       /* Fondo del pie de tabla */
-    font-style: italic;                /* Texto en cursiva */
-    color: #666;                     /* Color gris */
-    text-align: center;                /* Centra el texto */
-    font-size: 0.85rem;                /* Texto un poco más pequeño */
+    background-color: #f7f6f2;
+    /* Fondo del pie de tabla */
+    font-style: italic;
+    /* Texto en cursiva */
+    color: #666;
+    /* Color gris */
+    text-align: center;
+    /* Centra el texto */
+    font-size: 0.85rem;
+    /* Texto un poco más pequeño */
 }
 
 
@@ -1034,47 +1552,70 @@ body { /*estructura general de todas las página*/
 /* 6. PIES DE PÁGINA (FOOTERS)               */
 /* ========================================= */
 .footer {
-    background-color: #f4f4f4;        /* Fondo gris claro */
-    text-align: center;                 /* Centra el contenido */
-    padding: 20px;                      /* Espacio interno */
-    margin-top: auto;                   /* Empuja el footer hacia abajo */
+    background-color: #f4f4f4;
+    /* Fondo gris claro */
+    text-align: center;
+    /* Centra el contenido */
+    padding: 20px;
+    /* Espacio interno */
+    margin-top: auto;
+    /* Empuja el footer hacia abajo */
     /* SE VE EN EL PIE DE PÁGINA */
 }
 
 .footer strong {
-    color: #293b53;                     /* Cambia el color de los textos en negrita */
+    color: #293b53;
+    /* Cambia el color de los textos en negrita */
 }
 
 .mega-footer {
-    background-color: #f7f6f2;            /* Fondo del footer principal */
-    color: #333;                          /* Color general del texto */
-    padding-top: 4rem;                      /* Espacio superior */
-    border-top: 1px solid #eaeaea;        /* Línea superior */
+    background-color: #f7f6f2;
+    /* Fondo del footer principal */
+    color: #333;
+    /* Color general del texto */
+    padding-top: 4rem;
+    /* Espacio superior */
+    border-top: 1px solid #eaeaea;
+    /* Línea superior */
     /* SE VE EN EL FOOTER GRANDE DE LAS PÁGINAS */
 }
 
 .footer-container {
-    max-width: 1200px;                      /* Limita el ancho */
-    margin: 0 auto;                         /* Centra el footer */
-    display: grid;                          /* Organiza las columnas */
-    grid-template-columns: repeat(4, 1fr);  /* Crea 4 columnas iguales */
-    gap: 40px;                              /* Deja espacio entre columnas */
-    padding: 0 1.5rem 3rem 1.5rem;          /* Espacio interno */
+    max-width: 1200px;
+    /* Limita el ancho */
+    margin: 0 auto;
+    /* Centra el footer */
+    display: grid;
+    /* Organiza las columnas */
+    grid-template-columns: repeat(4, 1fr);
+    /* Crea 4 columnas iguales */
+    gap: 40px;
+    /* Deja espacio entre columnas */
+    padding: 0 1.5rem 3rem 1.5rem;
+    /* Espacio interno */
     /* SE VE EN LAS 4 COLUMNAS DEL FOOTER */
 }
 
 .footer-col h2 {
-    font-family: 'Times New Roman', serif;  /* Cambia la fuente */
-    font-size: 2.5rem;                      /* Hace grande el título */
-    margin-bottom: 1rem;                    /* Espacio debajo */
-    letter-spacing: 2px;                    /* Separa las letras */
+    font-family: 'Times New Roman', serif;
+    /* Cambia la fuente */
+    font-size: 2.5rem;
+    /* Hace grande el título */
+    margin-bottom: 1rem;
+    /* Espacio debajo */
+    letter-spacing: 2px;
+    /* Separa las letras */
 }
 
 .footer-col h3 {
-    font-size: 1rem;                     /* Tamaño del título */
-    margin-bottom: 1.5rem;               /* Espacio debajo */
-    color: #555;                       /* Color gris */
-    letter-spacing: 1px;                 /* Separa las letras */
+    font-size: 1rem;
+    /* Tamaño del título */
+    margin-bottom: 1.5rem;
+    /* Espacio debajo */
+    color: #555;
+    /* Color gris */
+    letter-spacing: 1px;
+    /* Separa las letras */
     /* SE VE EN TÍTULOS COMO:
     CONTACTO
     INFORMACIÓN
@@ -1082,10 +1623,14 @@ body { /*estructura general de todas las página*/
 }
 
 .footer-col p {
-    font-size: 0.9rem;                   /* Tamaño del texto */
-    line-height: 1.6;                    /* Separación entre líneas */
-    margin-bottom: 1rem;                 /* Espacio debajo */
-    color: #555;                       /* Color gris */
+    font-size: 0.9rem;
+    /* Tamaño del texto */
+    line-height: 1.6;
+    /* Separación entre líneas */
+    margin-bottom: 1rem;
+    /* Espacio debajo */
+    color: #555;
+    /* Color gris */
     /* SE VE EN LOS DATOS DEL FOOTER:
     HORARIO
     CONSULTAS
@@ -1093,53 +1638,79 @@ body { /*estructura general de todas las página*/
 }
 
 .footer-col ul {
-    list-style: none;                    /* Quita los puntos de las listas */
-    padding: 0;                          /* Quita el espacio interno */
+    list-style: none;
+    /* Quita los puntos de las listas */
+    padding: 0;
+    /* Quita el espacio interno */
 }
 
 .footer-col ul li {
-    margin-bottom: 0.8rem;               /* Separa los elementos de la lista */
+    margin-bottom: 0.8rem;
+    /* Separa los elementos de la lista */
 }
 
 .footer-col ul a {
-    text-decoration: none;               /* Quita el subrayado */
-    color: #555;                       /* Color gris */
-    font-size: 0.9rem;                   /* Tamaño del texto */
-    transition: color 0.3s;              /* Hace suave el cambio de color */
+    text-decoration: none;
+    /* Quita el subrayado */
+    color: #555;
+    /* Color gris */
+    font-size: 0.9rem;
+    /* Tamaño del texto */
+    transition: color 0.3s;
+    /* Hace suave el cambio de color */
 }
 
 .footer-col ul a:hover {
-    color: #33455c;                     /* Cambia el color al pasar el mouse */
-    text-decoration: underline;           /* Agrega subrayado */
+    color: #33455c;
+    /* Cambia el color al pasar el mouse */
+    text-decoration: underline;
+    /* Agrega subrayado */
     /* SE VE CUANDO PASAMOS EL MOUSE SOBRE LOS ENLACES DEL FOOTER */
 }
 
 .btn-subscribe {
-    background-color: #33455c;          /* Fondo azul */
-    color: white;                       /* Texto blanco */
-    border: none;                         /* Quita el borde */
-    padding: 10px 20px;                   /* Espacio interno */
-    cursor: pointer;                      /* Cambia el cursor */
-    font-size: 0.85rem;                   /* Tamaño del texto */
-    letter-spacing: 1px;                  /* Separa las letras */
+    background-color: #33455c;
+    /* Fondo azul */
+    color: white;
+    /* Texto blanco */
+    border: none;
+    /* Quita el borde */
+    padding: 10px 20px;
+    /* Espacio interno */
+    cursor: pointer;
+    /* Cambia el cursor */
+    font-size: 0.85rem;
+    /* Tamaño del texto */
+    letter-spacing: 1px;
+    /* Separa las letras */
     /* SE VE EN EL BOTÓN DE SUSCRIPCIÓN */
 }
 
 .footer-bottom {
-    background-color: #f0efe9;          /* Fondo de la parte inferior */
-    text-align: center;                   /* Centra el texto */
-    padding: 15px;                        /* Espacio interno */
-    font-size: 0.8rem;                    /* Tamaño pequeño */
-    color: #666;                        /* Color gris */
+    background-color: #f0efe9;
+    /* Fondo de la parte inferior */
+    text-align: center;
+    /* Centra el texto */
+    padding: 15px;
+    /* Espacio interno */
+    font-size: 0.8rem;
+    /* Tamaño pequeño */
+    color: #666;
+    /* Color gris */
     /* SE VE EN LA PARTE MÁS BAJA DEL FOOTER */
 }
 
 .brand-col .logo {
-    width: 150px;                         /* Define el ancho del logo */
-    height: auto;                         /* Mantiene la proporción */
-    display: block;                       /* Hace que sea un elemento de bloque */
+    width: 150px;
+    /* Define el ancho del logo */
+    height: auto;
+    /* Mantiene la proporción */
+    display: block;
+    /* Hace que sea un elemento de bloque */
     /* SE VE EN EL LOGO DEL FOOTER */
 }
+
+
 
 
 /* ========================================= */
@@ -1151,85 +1722,103 @@ body { /*estructura general de todas las página*/
 
     /* ENCABEZADO */
     .header {
-        flex-wrap: wrap;                /* Permite que los elementos pasen a otra línea */
-        gap: 15px;                      /* Deja espacio entre los elementos */
+        flex-wrap: wrap; /* Permite que los elementos pasen a otra línea */
+        gap: 15px; /* Deja espacio entre los elementos */
     }
 
     .nav-menu {
-        flex-wrap: wrap;                /* Permite que el menú ocupe varias líneas */
-        justify-content: center;        /* Centra las opciones */
-        gap: 15px;                      /* Deja espacio entre las opciones */
+        flex-wrap: wrap; /* Permite que el menú ocupe varias líneas */
+        justify-content: center; /* Centra las opciones */
+        gap: 15px; /* Deja espacio entre las opciones */
     }
 
     /* CATÁLOGO DE PRODUCTOS */
     .products-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr)); /* Muestra dos columnas */
-        gap: 20px;                      /* Reduce el espacio entre productos */
+        gap: 20px; /* Reduce el espacio entre productos */
     }
 
     .store-content {
-        padding: 25px;                  /* Reduce el espacio alrededor del catálogo */
+        padding: 25px; /* Reduce el espacio alrededor del catálogo */
     }
 
     .store-toolbar {
-        flex-wrap: wrap;                /* Permite que los controles pasen a otra línea */
-        gap: 15px;                      /* Deja espacio entre los controles */
+        flex-wrap: wrap; /* Permite que los controles pasen a otra línea */
+        gap: 15px; /* Deja espacio entre los controles */
     }
 
     .store-filters {
-        flex-wrap: wrap;                /* Permite que los filtros se acomoden */
-        gap: 10px;                      /* Deja espacio entre los filtros */
+        flex-wrap: wrap; /* Permite que los filtros se acomoden */
+        gap: 10px; /* Deja espacio entre los filtros */
     }
 
     /* CATEGORÍAS DE LA PÁGINA DE INICIO */
     .categorias-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr)); /* Muestra dos columnas */
-        gap: 20px;                      /* Deja espacio entre las tarjetas */
+        gap: 20px; /* Deja espacio entre las tarjetas */
     }
 
     /* SEDES */
     .sedes-centrado {
         grid-template-columns: repeat(2, minmax(0, 1fr)); /* Mantiene dos columnas */
-        grid-template-rows: auto;       /* Ajusta automáticamente las filas */
-        gap: 20px;                      /* Deja espacio entre las sedes */
+        grid-template-rows: auto; /* Ajusta automáticamente las filas */
+        gap: 20px; /* Deja espacio entre las sedes */
     }
 
     /* DETALLES DEL PRODUCTO */
     .product-top-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr)); /* Mantiene dos columnas */
-        gap: 25px;                      /* Reduce el espacio entre columnas */
+        gap: 25px; /* Reduce el espacio entre columnas */
     }
 
     .gallery-main {
-        height: 400px;                  /* Reduce la altura de la galería */
+        height: 400px; /* Reduce la altura de la galería */
     }
 
     .main-image {
-        max-width: 100%;                /* Evita que la imagen se desborde */
-        height: auto;                   /* Conserva las proporciones */
+        max-width: 100%; /* Evita que la imagen se desborde */
+        height: auto; /* Conserva las proporciones */
     }
 
     .gallery-thumbnails {
-        flex-direction: row;            /* Coloca las miniaturas en una fila */
-        flex-wrap: wrap;                /* Permite varias líneas de miniaturas */
+        flex-direction: row; /* Coloca las miniaturas en una fila */
+        flex-wrap: wrap; /* Permite varias líneas de miniaturas */
     }
 
     .product-bottom-grid {
         grid-template-columns: 1fr 2fr; /* Ajusta las columnas de los detalles */
-        gap: 25px;                      /* Deja espacio entre las columnas */
-        padding: 30px;                  /* Reduce el espacio interno */
+        gap: 25px; /* Deja espacio entre las columnas */
+        padding: 30px; /* Reduce el espacio interno */
     }
 
     /* PIE DE PÁGINA */
     .footer-container {
         grid-template-columns: repeat(2, minmax(0, 1fr)); /* Muestra dos columnas */
-        gap: 30px;                      /* Deja espacio entre las columnas */
+        gap: 30px; /* Deja espacio entre las columnas */
     }
 
     /* IMAGEN PRINCIPAL */
     .hero-img {
-        max-width: 100%;                /* Evita que la imagen se salga */
-        height: auto;                   /* Conserva las proporciones */
+        max-width: 100%; /* Evita que la imagen se salga */
+        height: auto; /* Conserva las proporciones */
+    }
+
+    /* CUENTA DE USUARIO */
+    .cuenta-usuario {
+        gap: 8px; /* Separa el saludo del botón */
+    }
+
+    .cuenta-identidad {
+        gap: 6px; /* Separa el icono del saludo */
+    }
+
+    .cuenta-saludo {
+        font-size: 0.85rem; /* Ajusta el tamaño del saludo */
+    }
+
+    .btn-cerrar-sesion {
+        padding: 7px 10px; /* Ajusta el espacio interno del botón */
+        font-size: 0.7rem; /* Reduce ligeramente el texto */
     }
 }
 
@@ -1243,131 +1832,197 @@ body { /*estructura general de todas las página*/
 
     /* ENCABEZADO */
     .header {
-        flex-direction: column;         /* Coloca el logo y el menú uno debajo del otro */
-        align-items: center;            /* Centra los elementos */
-        gap: 15px;                       /* Deja espacio entre ellos */
-        padding: 15px;                  /* Agrega espacio interno */
+        flex-direction: column; /* Coloca el logo y el menú uno debajo del otro */
+        align-items: center; /* Centra los elementos */
+        gap: 15px; /* Deja espacio entre ellos */
+        padding: 15px; /* Agrega espacio interno */
     }
 
     .nav-menu {
-        flex-wrap: wrap;                /* Permite que el menú pase a otra línea */
-        justify-content: center;        /* Centra las opciones */
-        gap: 10px;                       /* Reduce el espacio entre las opciones */
+        flex-wrap: wrap; /* Permite que el menú pase a otra línea */
+        justify-content: center; /* Centra las opciones */
+        gap: 10px; /* Reduce el espacio entre las opciones */
     }
 
     /* CATÁLOGO DE PRODUCTOS */
     .store-content {
-        padding: 20px 15px;             /* Reduce los espacios del catálogo */
+        padding: 20px 15px; /* Reduce los espacios del catálogo */
     }
 
     .store-toolbar {
-        flex-wrap: wrap;                /* Permite que los controles pasen a otra línea */
-        gap: 15px;                      /* Deja espacio entre los controles */
+        flex-wrap: wrap; /* Permite que los controles pasen a otra línea */
+        gap: 15px; /* Deja espacio entre los controles */
     }
 
     .store-filters {
-        flex-wrap: wrap;                /* Permite que los filtros se acomoden */
-        gap: 10px;                       /* Deja espacio entre los filtros */
+        flex-wrap: wrap; /* Permite que los filtros se acomoden */
+        gap: 10px; /* Deja espacio entre los filtros */
     }
 
     .products-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr)); /* Muestra dos columnas */
-        gap: 15px;                       /* Reduce el espacio entre productos */
+        gap: 15px; /* Reduce el espacio entre productos */
     }
 
     .product-card {
-        min-width: 0;                   /* Evita que la tarjeta fuerce el ancho */
+        min-width: 0; /* Evita que la tarjeta fuerce el ancho */
     }
 
     .product-image-container img {
-        max-width: 100%;                /* Evita que la imagen se desborde */
-        height: auto;                   /* Conserva las proporciones */
-        object-fit: contain;            /* Muestra la imagen sin deformarla */
+        max-width: 100%; /* Evita que la imagen se desborde */
+        height: auto; /* Conserva las proporciones */
+        object-fit: contain; /* Muestra la imagen sin deformarla */
     }
 
     .btn-quick-add {
-        opacity: 1;                     /* Mantiene visible el botón en pantallas táctiles */
+        opacity: 1; /* Mantiene visible el botón en pantallas táctiles */
     }
 
     /* FILTROS */
     .price-inputs {
         grid-template-columns: repeat(2, minmax(0, 1fr)); /* Mantiene dos campos por fila */
-        gap: 10px;                       /* Deja espacio entre los campos */
+        gap: 10px; /* Deja espacio entre los campos */
     }
 
     .filter-buttons {
-        flex-wrap: wrap;                /* Permite que los botones pasen a otra línea */
+        flex-wrap: wrap; /* Permite que los botones pasen a otra línea */
     }
 
     /* CATEGORÍAS */
     .categorias-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr)); /* Muestra dos columnas */
-        gap: 15px;                       /* Reduce el espacio entre las tarjetas */
+        gap: 15px; /* Reduce el espacio entre las tarjetas */
     }
 
     /* SEDES */
     .sedes-centrado {
         grid-template-columns: repeat(2, minmax(0, 1fr)); /* Mantiene dos columnas */
-        grid-template-rows: auto;       /* Ajusta las filas automáticamente */
-        gap: 15px;                       /* Reduce el espacio entre las sedes */
+        grid-template-rows: auto; /* Ajusta las filas automáticamente */
+        gap: 15px; /* Reduce el espacio entre las sedes */
     }
 
     /* DETALLES DEL PRODUCTO */
     .product-top-grid {
-        grid-template-columns: 1fr;     /* Coloca la galería y la compra en una columna */
-        gap: 25px;                       /* Deja espacio entre las secciones */
+        grid-template-columns: 1fr; /* Coloca la galería y la compra en una columna */
+        gap: 25px; /* Deja espacio entre las secciones */
     }
 
     .gallery-main {
-        height: auto;                   /* Permite que la galería se adapte */
-        min-height: 280px;              /* Conserva una altura mínima */
+        height: auto; /* Permite que la galería se adapte */
+        min-height: 280px; /* Conserva una altura mínima */
     }
 
     .main-image {
-        max-width: 100%;                /* Evita que la imagen se desborde */
-        height: auto;                   /* Conserva las proporciones */
+        max-width: 100%; /* Evita que la imagen se desborde */
+        height: auto; /* Conserva las proporciones */
     }
 
     .gallery-thumbnails {
-        flex-direction: row;            /* Coloca las miniaturas en una fila */
-        flex-wrap: wrap;                /* Permite varias líneas */
-        justify-content: center;        /* Centra las miniaturas */
-        gap: 10px;                       /* Deja espacio entre ellas */
+        flex-direction: row; /* Coloca las miniaturas en una fila */
+        flex-wrap: wrap; /* Permite varias líneas */
+        justify-content: center; /* Centra las miniaturas */
+        gap: 10px; /* Deja espacio entre ellas */
     }
 
     .gallery-header {
-        flex-wrap: wrap;                /* Permite que el encabezado se acomode */
-        gap: 10px;                       /* Deja espacio entre sus elementos */
+        flex-wrap: wrap; /* Permite que el encabezado se acomode */
+        gap: 10px; /* Deja espacio entre sus elementos */
     }
 
     .product-bottom-grid {
-        grid-template-columns: 1fr;     /* Coloca los detalles en una sola columna */
-        gap: 20px;                       /* Deja espacio entre las secciones */
-        padding: 20px 15px;             /* Reduce el espacio interno */
+        grid-template-columns: 1fr; /* Coloca los detalles en una sola columna */
+        gap: 20px; /* Deja espacio entre las secciones */
+        padding: 20px 15px; /* Reduce el espacio interno */
     }
 
     .btn-select-lenses {
-        max-width: 100%;                /* Evita que el botón se salga */
-        box-sizing: border-box;         /* Incluye el espacio interno en el ancho */
+        max-width: 100%; /* Evita que el botón se salga */
+        box-sizing: border-box; /* Incluye el espacio interno en el ancho */
     }
 
     /* PIE DE PÁGINA */
     .footer-container {
         grid-template-columns: repeat(2, minmax(0, 1fr)); /* Muestra dos columnas */
-        gap: 25px;                       /* Deja espacio entre las columnas */
+        gap: 25px; /* Deja espacio entre las columnas */
     }
 
     .footer-col {
-        min-width: 0;                   /* Permite que las columnas se reduzcan */
-        overflow-wrap: anywhere;        /* Evita que los textos largos se desborden */
+        min-width: 0; /* Permite que las columnas se reduzcan */
+        overflow-wrap: anywhere; /* Evita que los textos largos se desborden */
     }
 
     /* IMAGEN PRINCIPAL */
     .hero-img {
-        max-width: 100%;                /* Evita que la imagen se salga */
-        height: auto;                   /* Conserva las proporciones */
+        max-width: 100%; /* Evita que la imagen se salga */
+        height: auto; /* Conserva las proporciones */
+    }
+
+    /* CARRITO DE COMPRAS */
+    .gmo-carrito-layout {
+        grid-template-columns: 1fr; /* Coloca el carrito y el resumen en una columna */
+    }
+
+    .gmo-card-producto {
+        flex-direction: column; /* Coloca la imagen encima de la información */
+    }
+
+    .gmo-card-img {
+        width: 100%; /* Hace que la imagen ocupe todo el ancho */
+        border-right: none; /* Elimina el borde derecho */
+        border-bottom: 1px solid #e5e7eb; /* Agrega un borde inferior */
+    }
+
+    /* PÁGINA DE FINALIZAR COMPRA */
+    .chk-layout {
+        grid-template-columns: 1fr; /* Coloca las columnas una debajo de otra */
+    }
+
+    .chk-right-column {
+        order: -1; /* Muestra primero el resumen de compra */
+        padding: 24px 5%; /* Reduce el espacio interno */
+        border-bottom: 1px solid #e5e7eb; /* Separa el resumen del formulario */
+    }
+
+    .chk-left-column {
+        padding: 24px 5% 50px; /* Ajusta el espacio del formulario */
+        border-right: none; /* Elimina el borde derecho */
+    }
+
+    .chk-left-wrapper,
+    .chk-right-wrapper {
+        max-width: 100%; /* Permite que los contenedores ocupen todo el ancho */
+    }
+
+    .chk-grid-2,
+    .chk-grid-3 {
+        grid-template-columns: 1fr; /* Coloca los campos en una sola columna */
+    }
+
+    /* CUENTA DE USUARIO CON SESIÓN INICIADA */
+    .cuenta-usuario {
+        gap: 6px; /* Reduce el espacio entre los elementos */
+    }
+
+    .cuenta-identidad {
+        gap: 5px; /* Reduce el espacio entre el icono y el saludo */
+    }
+
+    .cuenta-icono {
+        width: 23px; /* Reduce el tamaño del icono */
+        height: 23px; /* Mantiene la proporción del icono */
+    }
+
+    .cuenta-saludo {
+        font-size: 0.75rem; /* Reduce el tamaño del saludo */
+    }
+
+    .btn-cerrar-sesion {
+        padding: 6px 9px; /* Reduce el espacio interno del botón */
+        font-size: 0.65rem; /* Reduce el tamaño del texto */
+        gap: 4px; /* Reduce el espacio entre el icono y el texto */
     }
 }
+
 
 /* ========================================= */
 /* 7.3 RESPONSIVE - CELULARES PEQUEÑOS        */
@@ -1378,121 +2033,202 @@ body { /*estructura general de todas las página*/
 
     /* ENCABEZADO */
     .header {
-        padding: 12px 10px;             /* Reduce el espacio interno */
-        gap: 12px;                       /* Reduce el espacio entre elementos */
+        padding: 12px 10px; /* Reduce el espacio interno */
+        gap: 12px; /* Reduce el espacio entre elementos */
     }
 
     .nav-menu {
-        gap: 8px;                        /* Reduce el espacio entre opciones */
+        gap: 8px; /* Reduce el espacio entre opciones */
     }
 
     /* CATÁLOGO DE PRODUCTOS */
     .store-content {
-        padding: 15px 10px;             /* Reduce los márgenes internos */
+        padding: 15px 10px; /* Reduce los márgenes internos */
     }
 
     .products-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr)); /* Mantiene dos columnas */
-        gap: 10px;                       /* Reduce el espacio entre productos */
+        gap: 10px; /* Reduce el espacio entre productos */
     }
 
     .product-info {
-        padding: 10px;                   /* Reduce el espacio interno */
+        padding: 10px; /* Reduce el espacio interno */
     }
 
     .product-name {
-        font-size: 14px;                 /* Reduce el tamaño del nombre */
-        overflow-wrap: anywhere;         /* Evita que el texto se desborde */
+        font-size: 14px; /* Reduce el tamaño del nombre */
+        overflow-wrap: anywhere; /* Evita que el texto se desborde */
     }
 
     .price {
-        font-size: 15px;                 /* Reduce el tamaño del precio */
+        font-size: 15px; /* Reduce el tamaño del precio */
     }
 
     .btn-quick-add {
-        font-size: 11px;                  /* Reduce el tamaño del texto */
-        padding: 8px 5px;                /* Ajusta el espacio del botón */
-        white-space: normal;             /* Permite que el texto pase a otra línea */
+        font-size: 11px; /* Reduce el tamaño del texto */
+        padding: 8px 5px; /* Ajusta el espacio del botón */
+        white-space: normal; /* Permite que el texto pase a otra línea */
     }
 
     /* CATEGORÍAS */
     .categorias-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr)); /* Mantiene dos columnas */
-        gap: 10px;                       /* Reduce el espacio entre tarjetas */
+        gap: 10px; /* Reduce el espacio entre tarjetas */
     }
 
     /* SEDES */
     .sedes-centrado {
         grid-template-columns: repeat(2, minmax(0, 1fr)); /* Mantiene dos columnas */
-        grid-template-rows: auto;        /* Ajusta la altura de las filas */
-        gap: 10px;                       /* Reduce el espacio entre sedes */
-        align-items: stretch;            /* Iguala la altura de las tarjetas por fila */
+        grid-template-rows: auto; /* Ajusta la altura de las filas */
+        gap: 10px; /* Reduce el espacio entre sedes */
+        align-items: stretch; /* Iguala la altura de las tarjetas por fila */
     }
 
     .sedes-centrado .card {
-        width: 100%;                     /* Ocupa todo el ancho disponible */
-        min-width: 0;                    /* Permite reducir el ancho de la tarjeta */
-        height: 100%;                    /* Aprovecha la altura de la fila */
+        width: 100%; /* Ocupa todo el ancho disponible */
+        min-width: 0; /* Permite reducir el ancho de la tarjeta */
+        height: 100%; /* Aprovecha la altura de la fila */
     }
 
     .sedes-centrado .card img {
-        width: 100%;                     /* Ajusta la imagen al ancho de la tarjeta */
-        height: 150px;                   /* Iguala la altura de las imágenes */
-        object-fit: cover;               /* Recorta la imagen sin deformarla */
-        display: block;                  /* Evita espacios debajo de la imagen */
+        width: 100%; /* Ajusta la imagen al ancho de la tarjeta */
+        height: 150px; /* Iguala la altura de las imágenes */
+        object-fit: cover; /* Recorta la imagen sin deformarla */
+        display: block; /* Evita espacios debajo de la imagen */
     }
 
     .titulo-sedes {
-        font-size: 22px;                 /* Reduce el tamaño del título */
-        text-align: center;              /* Centra el título */
+        font-size: 22px; /* Reduce el tamaño del título */
+        text-align: center; /* Centra el título */
     }
 
     /* DETALLES DEL PRODUCTO */
     .gallery-main {
-        min-height: 220px;               /* Reduce la altura mínima de la galería */
+        min-height: 220px; /* Reduce la altura mínima de la galería */
     }
 
     .main-image {
-        max-width: 100%;                 /* Evita que la imagen se desborde */
-        height: auto;                    /* Conserva las proporciones */
+        max-width: 100%; /* Evita que la imagen se desborde */
+        height: auto; /* Conserva las proporciones */
     }
 
     .product-bottom-grid {
-        padding: 15px 5px;               /* Reduce el espacio interno */
+        padding: 15px 5px; /* Reduce el espacio interno */
     }
 
     .section-title {
-        font-size: 21px;                 /* Reduce el tamaño del título */
+        font-size: 21px; /* Reduce el tamaño del título */
     }
 
     /* FILTROS */
     .price-inputs {
-        grid-template-columns: 1fr;      /* Coloca los campos en una columna */
+        grid-template-columns: 1fr; /* Coloca los campos en una columna */
     }
 
     /* PIE DE PÁGINA */
     .footer-container {
-        grid-template-columns: 1fr;      /* Coloca las secciones en una columna */
-        gap: 20px;                       /* Deja espacio entre las secciones */
+        grid-template-columns: 1fr; /* Coloca las secciones en una columna */
+        gap: 20px; /* Deja espacio entre las secciones */
     }
 
     .footer-bottom {
-        text-align: center;              /* Centra el texto final */
+        text-align: center; /* Centra el texto final */
+    }
+
+    /* CUENTA DE USUARIO */
+    .cuenta-usuario {
+        gap: 5px; /* Reduce el espacio entre el saludo y el botón */
+    }
+
+    .cuenta-identidad {
+        gap: 4px; /* Reduce el espacio entre el icono y el saludo */
+    }
+
+    .cuenta-icono {
+        width: 21px; /* Reduce el tamaño del icono */
+        height: 21px; /* Mantiene la proporción del icono */
+    }
+
+    .cuenta-saludo {
+        font-size: 0.7rem; /* Ajusta el tamaño del saludo */
+    }
+
+    .btn-cerrar-sesion {
+        padding: 5px 7px; /* Reduce el tamaño del botón */
+        font-size: 0.6rem; /* Reduce el tamaño del texto */
+        gap: 3px; /* Reduce el espacio entre el icono y el texto */
     }
 }
+
+
+/* ========================================= */
+/* 7.4 RESPONSIVE - CARRITO Y CHECKOUT        */
+/* Pantallas de 900px o menos                */
+/* ========================================= */
+
+@media (max-width: 900px) {
+
+    /* CARRITO DE COMPRAS */
+    .gmo-carrito-layout {
+        grid-template-columns: 1fr; /* Coloca el carrito y el resumen en una columna */
+    }
+
+    .gmo-card-producto {
+        flex-direction: column; /* Coloca la imagen encima de la información */
+    }
+
+    .gmo-card-img {
+        width: 100%; /* Hace que la imagen ocupe todo el ancho */
+        border-right: none; /* Elimina el borde derecho */
+        border-bottom: 1px solid #e5e7eb; /* Agrega un borde inferior */
+    }
+
+    /* PÁGINA DE FINALIZAR COMPRA */
+    .chk-layout {
+        grid-template-columns: 1fr; /* Coloca las columnas una debajo de otra */
+    }
+
+    .chk-right-column {
+        order: -1; /* Muestra primero el resumen de compra */
+        padding: 24px 5%; /* Reduce el espacio interno */
+        border-bottom: 1px solid #e5e7eb; /* Separa el resumen del formulario */
+    }
+
+    .chk-left-column {
+        padding: 24px 5% 50px; /* Ajusta el espacio del formulario */
+        border-right: none; /* Elimina el borde derecho */
+    }
+
+    .chk-left-wrapper,
+    .chk-right-wrapper {
+        max-width: 100%; /* Permite que los contenedores ocupen todo el ancho */
+    }
+
+    .chk-grid-2,
+    .chk-grid-3 {
+        grid-template-columns: 1fr; /* Coloca los campos en una sola columna */
+    }
+}
+
+
+
 /* ====================cambios para la la segunda entrega =============== */
 /* ==================cambio en el inicio y sedes ======================= */
 /* Transición suave para las tarjetas de categorías */
 .categorias-grid .card {
     transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
-    display: block; /* Asegura que se comporte como un bloque interactivo */
+    display: block;
+    /* Asegura que se comporte como un bloque interactivo */
 }
 
 /* Efecto al pasar el mouse por encima (Hover) */
 .categorias-grid .card:hover {
-    transform: scale(1.05) rotate(1.5deg); /* Aumenta un 5% su tamaño y gira ligeramente */
-    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.15); /* Crea el efecto de sombra elevada / flotante */
+    transform: scale(1.05) rotate(1.5deg);
+    /* Aumenta un 5% su tamaño y gira ligeramente */
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.15);
+    /* Crea el efecto de sombra elevada / flotante */
 }
+
 /* ============================fin en el inicio y sedes====================== */
 
 /*=============estilos en los productos=================== */
@@ -1503,9 +2239,12 @@ body { /*estructura general de todas las página*/
 
 /* Efecto al pasar el cursor sobre la tarjeta de producto */
 .products-grid .product-card:hover {
-    transform: scale(1.03) rotate(1deg); /* Aumenta un 3% su tamaño y gira sutilmente 1 grado */
-    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15); /* Crea la sombra elevada / flotante */
+    transform: scale(1.03) rotate(1deg);
+    /* Aumenta un 3% su tamaño y gira sutilmente 1 grado */
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+    /* Crea la sombra elevada / flotante */
 }
+
 /*======================fin de estilos en los productos=============================== */
 
 /*============suave para el logo (escala y sombra)===================================*/
@@ -1515,22 +2254,27 @@ body { /*estructura general de todas las página*/
 
 /* Efecto al pasar el cursor: Crece y se eleva con sombra */
 .header .logo-header:hover {
-    transform: scale(1.08); /* Aumenta un 8% su tamaño */
-    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.25)); /* Sombra elevada y difusa */
+    transform: scale(1.08);
+    /* Aumenta un 8% su tamaño */
+    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.25));
+    /* Sombra elevada y difusa */
 }
+
 /*======================fin de suave para el logo (escala y sombra)=============================== */
 
 /* Transición suave para los botones de acción en la página de detalles */
-.btn-select-lenses, 
+.btn-select-lenses,
 .btn-try-model {
     transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
 }
 
 /* Efecto al pasar el cursor: Solo crece con una sombra negra elegante */
-.btn-select-lenses:hover, 
+.btn-select-lenses:hover,
 .btn-try-model:hover {
-    transform: scale(1.05); /* Solo aumenta un 5% su tamaño sin girar */
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); /* Sombra negra más marcada y elevada */
+    transform: scale(1.05);
+    /* Solo aumenta un 5% su tamaño sin girar */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    /* Sombra negra más marcada y elevada */
 }
 
 
@@ -1539,75 +2283,2029 @@ body { /*estructura general de todas las página*/
 /* ========================================= */
 
 .modal {
-    display: none;                         /* Oculta la ventana inicialmente */
-    position: fixed;                       /* Mantiene la ventana fija en pantalla */
-    z-index: 1000;                         /* Hace que aparezca encima del contenido */
-    top: 0;                                /* Empieza desde arriba */
-    left: 0;                               /* Empieza desde la izquierda */
-    width: 100%;                           /* Ocupa todo el ancho */
-    height: 100%;                          /* Ocupa toda la altura */
-    background-color: rgba(0, 0, 0, 0.6);  /* Oscurece el fondo */
-    justify-content: center;               /* Centra horizontalmente */
-    align-items: center;                   /* Centra verticalmente */
+    display: none;
+    /* Oculta la ventana inicialmente */
+    position: fixed;
+    /* Mantiene la ventana fija en pantalla */
+    z-index: 1000;
+    /* Hace que aparezca encima del contenido */
+    top: 0;
+    /* Empieza desde arriba */
+    left: 0;
+    /* Empieza desde la izquierda */
+    width: 100%;
+    /* Ocupa todo el ancho */
+    height: 100%;
+    /* Ocupa toda la altura */
+    background-color: rgba(0, 0, 0, 0.6);
+    /* Oscurece el fondo */
+    justify-content: center;
+    /* Centra horizontalmente */
+    align-items: center;
+    /* Centra verticalmente */
 }
 
 .modal-contenido {
-    background-color: white;               /* Fondo blanco */
-    padding: 30px;                         /* Espacio interno */
-    border-radius: 12px;                   /* Redondea las esquinas */
-    width: 90%;                            /* Se adapta a pantallas pequeñas */
-    max-width: 400px;                      /* Limita el ancho máximo */
-    display: flex;                         /* Organiza los elementos */
-    flex-direction: column;                /* Coloca los elementos en columna */
-    gap: 12px;                             /* Separa los elementos */
+    background-color: white;
+    /* Fondo blanco */
+    padding: 30px;
+    /* Espacio interno */
+    border-radius: 12px;
+    /* Redondea las esquinas */
+    width: 90%;
+    /* Se adapta a pantallas pequeñas */
+    max-width: 400px;
+    /* Limita el ancho máximo */
+    display: flex;
+    /* Organiza los elementos */
+    flex-direction: column;
+    /* Coloca los elementos en columna */
+    gap: 12px;
+    /* Separa los elementos */
 }
 
 .modal-contenido h2 {
-    color: #293b53;                        /* Color del título */
-    text-align: center;                    /* Centra el título */
+    color: #293b53;
+    /* Color del título */
+    text-align: center;
+    /* Centra el título */
 }
 
 .modal-contenido p {
-    text-align: center;                    /* Centra el texto */
-    font-size: 0.95rem;                    /* Define el tamaño */
-    line-height: 1.5;                      /* Separa las líneas */
+    text-align: center;
+    /* Centra el texto */
+    font-size: 0.95rem;
+    /* Define el tamaño */
+    line-height: 1.5;
+    /* Separa las líneas */
 }
 
 .modal-contenido form {
-    display: flex;                         /* Organiza el formulario */
-    flex-direction: column;                /* Coloca los campos en columna */
-    gap: 10px;                             /* Separa los campos */
+    display: flex;
+    /* Organiza el formulario */
+    flex-direction: column;
+    /* Coloca los campos en columna */
+    gap: 10px;
+    /* Separa los campos */
 }
 
 .modal-contenido label {
-    font-size: 0.9rem;                     /* Tamaño de las etiquetas */
-    font-weight: bold;                     /* Resalta las etiquetas */
+    font-size: 0.9rem;
+    /* Tamaño de las etiquetas */
+    font-weight: bold;
+    /* Resalta las etiquetas */
 }
 
 .modal-contenido input {
-    width: 100%;                           /* Ocupa todo el ancho */
-    padding: 10px;                         /* Espacio interno */
-    border: 1px solid #ccc;                /* Borde gris */
-    border-radius: 6px;                    /* Redondea las esquinas */
+    width: 100%;
+    /* Ocupa todo el ancho */
+    padding: 10px;
+    /* Espacio interno */
+    border: 1px solid #ccc;
+    /* Borde gris */
+    border-radius: 6px;
+    /* Redondea las esquinas */
 }
 
 .modal-contenido button {
-    padding: 10px;                         /* Espacio interno */
-    border: none;                          /* Quita el borde */
-    border-radius: 6px;                    /* Redondea las esquinas */
-    cursor: pointer;                       /* Cambia el cursor */
-    background-color: #33455c;             /* Fondo azul */
-    color: white;                          /* Texto blanco */
-    transition: background-color 0.3s ease; /* Suaviza el cambio */
+    padding: 10px;
+    /* Espacio interno */
+    border: none;
+    /* Quita el borde */
+    border-radius: 6px;
+    /* Redondea las esquinas */
+    cursor: pointer;
+    /* Cambia el cursor */
+    background-color: #33455c;
+    /* Fondo azul */
+    color: white;
+    /* Texto blanco */
+    transition: background-color 0.3s ease;
+    /* Suaviza el cambio */
 }
 
 .modal-contenido button:hover {
-    background-color: #293b53;             /* Oscurece el botón */
+    background-color: #293b53;
+    /* Oscurece el botón */
 }
 
 /* Ajuste para celulares */
 @media (max-width: 480px) {
     .modal-contenido {
-        padding: 20px;                     /* Reduce el espacio interno */
+        padding: 20px;
+        /* Reduce el espacio interno */
     }
+}
+
+
+/* ==========================================
+   ICONOS HEADER (CUENTA + CARRITO)
+   ========================================== */
+.cuenta-header {
+    display: flex;
+    /* Coloca los iconos en una misma fila */
+    align-items: center;
+    /* Centra verticalmente los iconos */
+    gap: 18px;
+    /* Separa el icono de cuenta y carrito */
+}
+
+.btn-cuenta,
+.btn-carrito {
+    background: transparent;
+    /* Elimina el fondo de los botones */
+    border: none;
+    /* Quita los bordes */
+    color: #ffffff;
+    /* Establece el color blanco para los iconos */
+    cursor: pointer;
+    /* Muestra la mano al pasar el cursor */
+    position: relative;
+    /* Permite posicionar el contador del carrito */
+    display: flex;
+    /* Organiza el contenido mediante Flexbox */
+    align-items: center;
+    /* Centra verticalmente el contenido */
+    text-decoration: none;
+    /* Elimina el subrayado de los enlaces */
+    padding: 4px;
+    /* Agrega espacio interno */
+    transition: opacity 0.2s ease;
+    /* Suaviza el cambio de transparencia */
+}
+
+.btn-cuenta:hover,
+.btn-carrito:hover {
+    opacity: 0.75;
+    /* Reduce la opacidad al pasar el cursor */
+}
+
+/* Contador de productos que aparecen en el carrito */
+.contador-carrito {
+    position: absolute;
+    /* Permite ubicar el contador sobre el icono */
+    bottom: -2px;
+    /* Coloca el contador en la parte inferior */
+    right: -5px;
+    /* Desplaza el contador hacia la derecha */
+    background-color: #111827;
+    /* Establece el fondo oscuro */
+    color: #ffffff;
+    /* Coloca el número en color blanco */
+    border: 1px solid #ffffff;
+    /* Agrega un borde blanco */
+    font-size: 11px;
+    /* Define el tamaño del número */
+    font-weight: 700;
+    /* Coloca el número en negrita */
+    min-width: 18px;
+    /* Establece el ancho mínimo */
+    height: 18px;
+    /* Define la altura del contador */
+    border-radius: 50%;
+    /* Convierte el contador en un círculo */
+    display: none;
+    /* Oculta el contador inicialmente */
+    align-items: center;
+    /* Centra verticalmente el número */
+    justify-content: center;
+    /* Centra horizontalmente el número */
+    padding: 0 4px;
+    /* Agrega espacio horizontal interno */
+}
+
+
+
+/* ==========================================
+   9. PÁGINA CARRITO ESTILO GMO (VACÍO Y LLENO)
+   ========================================== */
+
+/* Barra superior de promoción del carrito */
+.promo-banner {
+    background-color: #9e9e9e;
+    /* Establece el fondo gris de la barra */
+    color: #ffffff;
+    /* Coloca el texto en color blanco */
+    text-align: center;
+    /* Centra el texto horizontalmente */
+    padding: 10px 16px;
+    /* Agrega espacio interno */
+    font-size: 14px;
+    /* Define el tamaño del texto */
+    letter-spacing: 0.3px;
+    /* Separa ligeramente las letras */
+}
+
+/* Contenedor principal de la página del carrito */
+.carrito-page-main {
+    background-color: #ffffff;
+    /* Establece el fondo blanco */
+    min-height: 55vh;
+    /* Define una altura mínima */
+    padding: 60px 8%;
+    /* Agrega espacio interno */
+    color: #1f3347;
+    /* Define el color general del texto */
+}
+
+/* Elimina el espacio interno cuando se necesita */
+.carrito-page-main.sin-padding {
+    padding: 0;
+    /* Quita todo el padding */
+}
+
+/* ------------------------------------------
+   9.1 ESTADO DEL CARRITO VACÍO
+   ------------------------------------------ */
+
+/* Título que aparece cuando no hay productos */
+.carrito-vacio-gmo h2 {
+    font-size: 22px;
+    /* Define el tamaño del título */
+    font-weight: 400;
+    /* Establece un grosor normal */
+    letter-spacing: 1px;
+    /* Separa las letras */
+    color: #1f3347;
+    /* Establece el color del título */
+    margin-bottom: 22px;
+    /* Separa el título del botón */
+}
+
+/* Botón para regresar a comprar productos */
+.btn-ir-comprar {
+    display: inline-flex;
+    /* Permite alinear el contenido */
+    align-items: center;
+    /* Centra los elementos verticalmente */
+    gap: 24px;
+    /* Separa los elementos internos */
+    text-decoration: none;
+    /* Elimina el subrayado */
+    color: #1f3347;
+    /* Define el color del texto */
+    font-size: 13px;
+    /* Establece el tamaño del texto */
+    font-weight: 600;
+    /* Resalta el texto */
+    letter-spacing: 1.2px;
+    /* Separa las letras */
+    padding-bottom: 6px;
+    /* Agrega espacio inferior */
+    border-bottom: 1px solid #1f3347;
+    /* Coloca una línea inferior */
+    transition: opacity 0.2s ease;
+    /* Suaviza el cambio de opacidad */
+}
+
+/* Efecto al pasar el cursor por el botón */
+.btn-ir-comprar:hover {
+    opacity: 0.65;
+    /* Reduce la opacidad */
+}
+
+/* ------------------------------------------
+   9.2 ESTADO DEL CARRITO CON PRODUCTOS
+   ------------------------------------------ */
+
+/* Distribución principal en dos columnas */
+.gmo-carrito-layout {
+    display: grid;
+    /* Activa el sistema Grid */
+    grid-template-columns: 1.65fr 1fr;
+    /* Define el ancho de las columnas */
+    min-height: 65vh;
+    /* Establece una altura mínima */
+    text-align: left;
+    /* Alinea el texto a la izquierda */
+}
+
+/* Columna izquierda donde aparecen los productos */
+.gmo-col-izquierda {
+    background-color: #ffffff;
+    /* Establece el fondo blanco */
+    padding: 48px 5% 60px 8%;
+    /* Agrega espacio interno */
+}
+
+/* Título principal del carrito */
+.gmo-titulo-pagina {
+    font-family: Georgia, 'Times New Roman', serif;
+    /* Define la tipografía */
+    font-size: 36px;
+    /* Establece el tamaño del título */
+    font-weight: 400;
+    /* Utiliza un grosor normal */
+    color: #111827;
+    /* Define el color del texto */
+    margin: 0 0 6px 0;
+    /* Agrega espacio inferior */
+}
+
+/* Subtítulo que acompaña al título principal */
+.gmo-subtitulo-pagina {
+    font-size: 14px;
+    /* Define el tamaño del texto */
+    font-weight: 600;
+    /* Resalta el subtítulo */
+    color: #1f2937;
+    /* Establece el color */
+    margin: 0 0 28px 0;
+    /* Separa el subtítulo de los productos */
+}
+
+/* Tarjeta individual de cada producto del carrito */
+.gmo-card-producto {
+    display: flex;
+    /* Coloca imagen e información en fila */
+    border: 1px solid #2c3e50;
+    /* Agrega un borde alrededor */
+    margin-bottom: 18px;
+    /* Separa las tarjetas */
+    background-color: #f4f5f7;
+    /* Establece un fondo gris claro */
+}
+
+/* Contenedor de la imagen del producto */
+.gmo-card-img {
+    width: 180px;
+    /* Define el ancho de la imagen */
+    min-width: 180px;
+    /* Evita que se reduzca demasiado */
+    background-color: #ffffff;
+    /* Establece el fondo blanco */
+    display: flex;
+    /* Activa Flexbox */
+    align-items: center;
+    /* Centra la imagen verticalmente */
+    justify-content: center;
+    /* Centra la imagen horizontalmente */
+    padding: 16px;
+    /* Agrega espacio interno */
+    border-right: 1px solid #e5e7eb;
+    /* Separa la imagen de la información */
+}
+
+/* Imagen del producto dentro de la tarjeta */
+.gmo-card-img img {
+    width: 140px;
+    /* Define el ancho de la imagen */
+    height: 95px;
+    /* Define la altura de la imagen */
+    object-fit: contain;
+    /* Mantiene la proporción de la imagen */
+}
+
+/* Contenedor de la información del producto */
+.gmo-card-info {
+    flex: 1;
+    /* Ocupa el espacio disponible */
+    padding: 18px 22px;
+    /* Agrega espacio interno */
+    display: flex;
+    /* Activa Flexbox */
+    flex-direction: column;
+    /* Organiza el contenido verticalmente */
+    justify-content: space-between;
+    /* Distribuye el contenido */
+}
+
+/* Parte superior de la tarjeta del producto */
+.gmo-card-top {
+    display: flex;
+    /* Coloca los elementos en fila */
+    justify-content: space-between;
+    /* Separa el nombre y el botón eliminar */
+    align-items: flex-start;
+    /* Alinea los elementos arriba */
+    gap: 12px;
+    /* Agrega separación entre elementos */
+}
+
+/* Categoría del producto */
+.gmo-categoria {
+    display: block;
+    /* Ocupa una línea completa */
+    font-size: 11px;
+    /* Define el tamaño del texto */
+    letter-spacing: 1px;
+    /* Separa las letras */
+    color: #6b7280;
+    /* Establece un color gris */
+    text-transform: uppercase;
+    /* Convierte el texto en mayúsculas */
+    margin-bottom: 4px;
+    /* Separa la categoría del nombre */
+}
+
+/* Nombre del producto dentro del carrito */
+.gmo-titulo-prod {
+    font-size: 16px;
+    /* Define el tamaño del nombre */
+    font-weight: 600;
+    /* Resalta el nombre */
+    color: #111827;
+    /* Establece el color del texto */
+    margin: 0;
+    /* Elimina los márgenes */
+}
+
+/* Botón para eliminar un producto */
+.gmo-btn-trash {
+    background: none;
+    /* Elimina el fondo */
+    border: none;
+    /* Elimina el borde */
+    color: #374151;
+    /* Define el color del icono */
+    cursor: pointer;
+    /* Muestra el cursor de selección */
+    padding: 4px;
+    /* Agrega espacio interno */
+}
+
+/* Cambia el color del botón al pasar el cursor */
+.gmo-btn-trash:hover {
+    color: #dc2626;
+    /* Cambia el icono a rojo */
+}
+
+/* Parte inferior de la tarjeta del producto */
+.gmo-card-bottom {
+    display: flex;
+    /* Coloca cantidad y precio en fila */
+    justify-content: space-between;
+    /* Separa ambos elementos */
+    align-items: flex-end;
+    /* Alinea los elementos abajo */
+    margin-top: 18px;
+    /* Agrega espacio superior */
+}
+
+/* Contenedor para modificar la cantidad del producto */
+.gmo-cantidad-box {
+    display: flex;
+    /* Alinea los elementos en fila */
+    align-items: center;
+    /* Centra verticalmente */
+    gap: 8px;
+    /* Separa los elementos */
+    font-size: 14px;
+    /* Define el tamaño del texto */
+    color: #374151;
+    /* Establece el color */
+}
+
+/* Botones para aumentar o disminuir la cantidad */
+.gmo-cantidad-box button {
+    width: 26px;
+    /* Define el ancho del botón */
+    height: 26px;
+    /* Define la altura del botón */
+    border: 1px solid #cbd5e1;
+    /* Agrega un borde */
+    background: #ffffff;
+    /* Establece el fondo blanco */
+    cursor: pointer;
+    /* Muestra el cursor de selección */
+    font-weight: bold;
+    /* Resalta el símbolo */
+}
+
+/* Precio individual del producto */
+.gmo-precio-prod {
+    font-size: 17px;
+    /* Define el tamaño del precio */
+    font-weight: 600;
+    /* Resalta el precio */
+    color: #111827;
+    /* Establece el color */
+}
+
+/* Contenedor del botón para limpiar el carrito */
+.gmo-limpiar-wrap {
+    display: flex;
+    /* Activa Flexbox */
+    justify-content: flex-end;
+    /* Coloca el botón a la derecha */
+    margin-top: 24px;
+    /* Agrega espacio superior */
+}
+
+/* Botón para eliminar todos los productos */
+.gmo-btn-limpiar {
+    background-color: #2c3e50;
+    /* Establece el fondo azul oscuro */
+    color: #ffffff;
+    /* Coloca el texto en blanco */
+    border: none;
+    /* Elimina el borde */
+    padding: 12px 22px;
+    /* Agrega espacio interno */
+    font-size: 13px;
+    /* Define el tamaño del texto */
+    font-weight: 600;
+    /* Resalta el texto */
+    letter-spacing: 0.8px;
+    /* Separa las letras */
+    cursor: pointer;
+    /* Muestra el cursor de selección */
+    display: inline-flex;
+    /* Permite alinear el contenido */
+    align-items: center;
+    /* Centra verticalmente */
+    gap: 8px;
+    /* Separa el icono del texto */
+}
+
+/* Efecto al pasar el cursor por el botón */
+.gmo-btn-limpiar:hover {
+    background-color: #1a252f;
+    /* Oscurece el fondo */
+}
+
+/* ------------------------------------------
+   9.3 COLUMNA DERECHA: RESUMEN DEL PEDIDO
+   ------------------------------------------ */
+
+/* Contenedor de la columna del resumen */
+.gmo-col-derecha {
+    background-color: #f4f5f7;
+    /* Establece un fondo gris claro */
+    padding: 48px 8% 60px 6%;
+    /* Agrega espacio interno */
+    border-left: 1px solid #e5e7eb;
+    /* Separa ambas columnas */
+}
+
+/* Título del resumen de compra */
+.gmo-resumen-titulo {
+    font-family: Georgia, 'Times New Roman', serif;
+    /* Define la tipografía */
+    font-size: 20px;
+    /* Establece el tamaño del título */
+    font-weight: 400;
+    /* Utiliza un grosor normal */
+    letter-spacing: 0.8px;
+    /* Separa las letras */
+    color: #111827;
+    /* Define el color */
+    margin: 0 0 26px 0;
+    /* Agrega espacio inferior */
+}
+
+/* Filas que muestran subtotal, descuento y otros importes */
+.gmo-resumen-fila {
+    display: flex;
+    /* Coloca los textos en fila */
+    justify-content: space-between;
+    /* Separa descripción e importe */
+    font-size: 15px;
+    /* Define el tamaño del texto */
+    color: #374151;
+    /* Establece el color */
+    margin-bottom: 14px;
+    /* Separa las filas */
+}
+
+/* Texto correspondiente al descuento */
+.gmo-texto-descuento {
+    color: #dc2626;
+    /* Resalta el descuento en rojo */
+    font-weight: 600;
+    /* Da mayor importancia al texto */
+}
+
+/* Contenedor para ingresar un cupón de descuento */
+.gmo-cupon-bloque {
+    margin-top: 22px;
+    /* Agrega espacio superior */
+}
+
+/* Etiqueta del campo de cupón */
+.gmo-cupon-bloque label {
+    display: block;
+    /* Coloca la etiqueta en una línea */
+    font-size: 14px;
+    /* Define el tamaño del texto */
+    font-weight: 600;
+    /* Resalta la etiqueta */
+    color: #1f2937;
+    /* Establece el color */
+    margin-bottom: 6px;
+    /* Separa la etiqueta del campo */
+}
+
+/* Mensaje informativo del cupón */
+.gmo-cupon-nota {
+    font-size: 12.5px;
+    /* Define el tamaño del mensaje */
+    color: #b91c1c;
+    /* Establece el color rojo */
+    line-height: 1.4;
+    /* Define la separación entre líneas */
+    margin: 0 0 12px 0;
+    /* Agrega espacio inferior */
+}
+
+/* Formulario para ingresar y aplicar el cupón */
+.gmo-cupon-form {
+    display: flex;
+    /* Coloca el campo y botón en fila */
+    gap: 8px;
+    /* Separa ambos elementos */
+}
+
+/* Campo de texto para escribir el cupón */
+.gmo-cupon-form input {
+    flex: 1;
+    /* Ocupa el espacio disponible */
+    padding: 11px 12px;
+    /* Agrega espacio interno */
+    border: 1px solid #9ca3af;
+    /* Agrega un borde gris */
+    background-color: #ffffff;
+    /* Establece el fondo blanco */
+    font-size: 14px;
+    /* Define el tamaño del texto */
+}
+
+/* Botón para aplicar el cupón */
+.gmo-cupon-form button {
+    background-color: #2c3e50;
+    /* Establece el fondo azul oscuro */
+    color: #ffffff;
+    /* Coloca el texto en blanco */
+    border: none;
+    /* Elimina el borde */
+    padding: 0 22px;
+    /* Agrega espacio horizontal */
+    font-size: 14px;
+    /* Define el tamaño del texto */
+    font-weight: 600;
+    /* Resalta el texto */
+    cursor: pointer;
+    /* Muestra el cursor de selección */
+}
+
+/* Línea que separa el cupón de los totales */
+.gmo-divisor {
+    border: none;
+    /* Elimina el borde predeterminado */
+    border-top: 1px solid #d1d5db;
+    /* Agrega una línea superior */
+    margin: 26px 0 20px;
+    /* Agrega separación vertical */
+}
+
+/* Fila que contiene el total de la compra */
+.gmo-total-fila {
+    display: flex;
+    /* Coloca el texto y el importe en fila */
+    justify-content: space-between;
+    /* Separa ambos elementos */
+    align-items: center;
+    /* Centra verticalmente */
+    margin-bottom: 22px;
+    /* Agrega espacio inferior */
+}
+
+/* Texto que identifica el total */
+.gmo-total-fila span {
+    font-size: 18px;
+    /* Define el tamaño del texto */
+    font-weight: 600;
+    /* Resalta el texto */
+    color: #111827;
+    /* Establece el color */
+}
+
+/* Importe total de la compra */
+.gmo-total-fila strong {
+    font-size: 26px;
+    /* Destaca el importe */
+    font-weight: 600;
+    /* Resalta el número */
+    color: #111827;
+    /* Establece el color */
+}
+
+/* Botón para continuar con el proceso de pago */
+.gmo-btn-pagar {
+    width: 100%;
+    /* Ocupa todo el ancho disponible */
+    padding: 15px;
+    /* Agrega espacio interno */
+    background-color: #2c3e50;
+    /* Establece el fondo azul oscuro */
+    color: #ffffff;
+    /* Coloca el texto en blanco */
+    border: none;
+    /* Elimina el borde */
+    font-size: 14px;
+    /* Define el tamaño del texto */
+    font-weight: 600;
+    /* Resalta el texto */
+    letter-spacing: 1px;
+    /* Separa las letras */
+    cursor: pointer;
+    /* Muestra el cursor de selección */
+}
+
+/* Efecto al pasar el cursor por el botón de pago */
+.gmo-btn-pagar:hover {
+    background-color: #1a252f;
+    /* Oscurece el fondo */
+}
+
+/* Texto legal que aparece debajo del botón de pago */
+.gmo-legal {
+    font-size: 12px;
+    /* Define el tamaño del texto */
+    color: #4b5563;
+    /* Establece un color gris */
+    text-align: center;
+    /* Centra el texto */
+    line-height: 1.5;
+    /* Mejora la separación entre líneas */
+    margin-top: 14px;
+    /* Agrega espacio superior */
+}
+
+/* Enlaces dentro del texto legal */
+.gmo-legal a {
+    color: #111827;
+    /* Establece el color del enlace */
+    text-decoration: underline;
+    /* Subraya el enlace */
+}
+
+
+
+/* ==========================================
+   10. CHECKOUT ESTILO GMO - ÓPTICA G&A
+   ========================================== */
+
+/* Configuración general de las cajas y espacios */
+* {
+    box-sizing: border-box;
+    /* Incluye padding y borde en las dimensiones */
+    margin: 0;
+    /* Elimina los márgenes predeterminados */
+    padding: 0;
+    /* Elimina los espacios internos predeterminados */
+}
+
+/* Estilos generales utilizados en la página de checkout */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    /* Define la tipografía */
+    background-color: #ffffff;
+    /* Establece el fondo blanco */
+    color: #1f2937;
+    /* Define el color general del texto */
+    line-height: 1.45;
+    /* Mejora la separación entre líneas */
+}
+
+/* ------------------------------------------
+   10.1 CABECERA BLANCA MINIMALISTA
+   ------------------------------------------ */
+
+/* Contenedor principal de la cabecera */
+.chk-header {
+    background-color: #ffffff;
+    /* Establece el fondo blanco */
+    border-bottom: 1px solid #e5e7eb;
+    /* Agrega una línea inferior */
+    padding: 18px 5%;
+    /* Agrega espacio interno */
+}
+
+/* Distribuye el logo y el enlace del carrito */
+.chk-header-container {
+    max-width: 1120px;
+    /* Limita el ancho del contenido */
+    margin: 0 auto;
+    /* Centra el contenedor */
+    display: flex;
+    /* Activa Flexbox */
+    justify-content: space-between;
+    /* Separa los elementos */
+    align-items: center;
+    /* Centra verticalmente */
+}
+
+/* Logo de la página de finalizar compra */
+.chk-brand-logo {
+    font-size: 28px;
+    /* Define el tamaño del logo */
+    font-weight: 700;
+    /* Resalta el logo */
+    letter-spacing: 1.5px;
+    /* Separa las letras */
+    color: #243746;
+    /* Establece el color */
+    text-decoration: none;
+    /* Elimina el subrayado */
+}
+
+/* Enlace para regresar al carrito */
+.chk-bag-link {
+    color: #243746;
+    /* Define el color del icono */
+    display: flex;
+    /* Activa Flexbox */
+    align-items: center;
+    /* Centra verticalmente */
+    padding: 6px;
+    /* Agrega espacio interno */
+    transition: opacity 0.2s;
+    /* Suaviza el cambio de opacidad */
+}
+
+/* Efecto al pasar el cursor por el enlace */
+.chk-bag-link:hover {
+    opacity: 0.7;
+    /* Reduce la opacidad */
+}
+
+/* ------------------------------------------
+   10.2 DISTRIBUCIÓN PRINCIPAL DEL CHECKOUT
+   ------------------------------------------ */
+
+/* Distribuye el formulario y el resumen en dos columnas */
+.chk-layout {
+    display: grid;
+    /* Activa el sistema Grid */
+    grid-template-columns: 1.25fr 1fr;
+    /* Define el ancho de las columnas */
+    min-height: calc(100vh - 73px);
+    /* Ocupa el alto disponible */
+}
+
+/* Columna izquierda donde se encuentra el formulario */
+.chk-left-column {
+    background-color: #ffffff;
+    /* Establece el fondo blanco */
+    padding: 36px 5% 70px 8%;
+    /* Agrega espacio interno */
+    border-right: 1px solid #e5e7eb;
+    /* Separa las columnas */
+}
+
+/* Limita y centra el contenido del formulario */
+.chk-left-wrapper {
+    max-width: 550px;
+    /* Establece el ancho máximo */
+    margin-left: auto;
+    /* Alinea el contenido a la derecha */
+}
+
+/* Separa las diferentes secciones del formulario */
+.chk-section {
+    margin-bottom: 28px;
+    /* Agrega espacio inferior */
+}
+
+/* Organiza el título y los enlaces de cada sección */
+.chk-section-header {
+    display: flex;
+    /* Coloca los elementos en fila */
+    justify-content: space-between;
+    /* Separa los elementos */
+    align-items: baseline;
+    /* Alinea los textos por su línea base */
+    margin-bottom: 12px;
+    /* Agrega espacio inferior */
+}
+
+/* Títulos principales de las secciones */
+.chk-title {
+    font-size: 20px;
+    /* Define el tamaño del título */
+    font-weight: 600;
+    /* Resalta el título */
+    color: #111827;
+    /* Establece el color */
+    margin-bottom: 12px;
+    /* Agrega espacio inferior */
+}
+
+/* Elimina el margen inferior cuando el título está en la cabecera */
+.chk-section-header .chk-title {
+    margin-bottom: 0;
+    /* Quita el margen inferior */
+}
+
+/* Subtítulos de las secciones */
+.chk-subtitle {
+    font-size: 16px;
+    /* Define el tamaño del subtítulo */
+    font-weight: 600;
+    /* Resalta el subtítulo */
+    color: #111827;
+    /* Establece el color */
+    margin-bottom: 6px;
+    /* Agrega espacio inferior */
+}
+
+/* Enlace para iniciar sesión */
+.chk-login-link {
+    font-size: 13.5px;
+    /* Define el tamaño del enlace */
+    color: #243746;
+    /* Establece el color */
+    text-decoration: underline;
+    /* Subraya el enlace */
+}
+
+/* Enlace a las condiciones de compra */
+.chk-conditions-link {
+    display: inline-block;
+    /* Permite controlar sus dimensiones */
+    font-size: 13px;
+    /* Define el tamaño del texto */
+    color: #243746;
+    /* Establece el color */
+    text-decoration: underline;
+    /* Subraya el enlace */
+    margin-bottom: 14px;
+    /* Agrega espacio inferior */
+}
+
+/* ------------------------------------------
+   10.3 GRILLAS Y ESPACIADOS DEL FORMULARIO
+   ------------------------------------------ */
+
+/* Distribuye dos campos en una misma fila */
+.chk-grid-2 {
+    display: grid;
+    /* Activa Grid */
+    grid-template-columns: 1fr 1fr;
+    /* Crea dos columnas iguales */
+    gap: 12px;
+    /* Separa los campos */
+}
+
+/* Distribuye tres campos en una misma fila */
+.chk-grid-3 {
+    display: grid;
+    /* Activa Grid */
+    grid-template-columns: 1fr 1fr 1fr;
+    /* Crea tres columnas iguales */
+    gap: 12px;
+    /* Separa los campos */
+}
+
+/* Clases auxiliares para controlar los márgenes */
+.mb-4 {
+    margin-bottom: 4px;
+}
+
+/* Agrega margen inferior de 4px */
+.mb-10 {
+    margin-bottom: 10px;
+}
+
+/* Agrega margen inferior de 10px */
+.mb-12 {
+    margin-bottom: 12px;
+}
+
+/* Agrega margen inferior de 12px */
+.mb-14 {
+    margin-bottom: 14px;
+}
+
+/* Agrega margen inferior de 14px */
+.mt-10 {
+    margin-top: 10px;
+}
+
+/* Agrega margen superior de 10px */
+.mt-12 {
+    margin-top: 12px;
+}
+
+/* Agrega margen superior de 12px */
+.mt-14 {
+    margin-top: 14px;
+}
+
+/* Agrega margen superior de 14px */
+
+/* ------------------------------------------
+   10.4 CAMPOS DE TEXTO Y LISTAS DESPLEGABLES
+   ------------------------------------------ */
+
+/* Contenedor de cada campo del formulario */
+.input-box {
+    position: relative;
+    /* Permite posicionar elementos internos */
+    width: 100%;
+    /* Ocupa todo el ancho disponible */
+}
+
+/* Estilos de los campos de entrada */
+.input-box input {
+    width: 100%;
+    /* Ocupa todo el ancho */
+    height: 48px;
+    /* Define la altura del campo */
+    padding: 0 14px;
+    /* Agrega espacio horizontal */
+    border: 1px solid #d1d5db;
+    /* Agrega un borde gris */
+    border-radius: 8px;
+    /* Redondea las esquinas */
+    font-size: 14px;
+    /* Define el tamaño del texto */
+    color: #111827;
+    /* Establece el color del texto */
+    background-color: #ffffff;
+    /* Establece el fondo blanco */
+    transition: border-color 0.2s, box-shadow 0.2s;
+    /* Suaviza los cambios */
+}
+
+/* Color del texto de ejemplo dentro del campo */
+.input-box input::placeholder {
+    color: #6b7280;
+    /* Establece un color gris */
+}
+
+/* Efecto cuando el usuario selecciona un campo */
+.input-box input:focus {
+    outline: none;
+    /* Elimina el contorno predeterminado */
+    border-color: #243746;
+    /* Cambia el color del borde */
+    box-shadow: 0 0 0 1px #243746;
+    /* Resalta el campo seleccionado */
+}
+
+/* Deja espacio para el icono dentro del campo */
+.input-with-icon input {
+    padding-right: 38px;
+    /* Agrega espacio a la derecha */
+}
+
+/* Icono informativo dentro de un campo */
+.field-icon {
+    position: absolute;
+    /* Permite ubicarlo dentro del campo */
+    right: 12px;
+    /* Lo separa del borde derecho */
+    top: 50%;
+    /* Lo posiciona verticalmente al centro */
+    transform: translateY(-50%);
+    /* Ajusta su posición vertical */
+    width: 18px;
+    /* Define el ancho */
+    height: 18px;
+    /* Define la altura */
+    border: 1.5px solid #6b7280;
+    /* Dibuja un borde circular */
+    border-radius: 50%;
+    /* Convierte el elemento en círculo */
+    font-size: 11px;
+    /* Define el tamaño del símbolo */
+    font-weight: 700;
+    /* Resalta el símbolo */
+    color: #6b7280;
+    /* Establece el color */
+    display: flex;
+    /* Activa Flexbox */
+    align-items: center;
+    /* Centra verticalmente */
+    justify-content: center;
+    /* Centra horizontalmente */
+    cursor: help;
+    /* Muestra el cursor de ayuda */
+}
+
+/* Icono de candado dentro de un campo */
+.field-icon-lock {
+    position: absolute;
+    /* Permite ubicarlo dentro del campo */
+    right: 12px;
+    /* Lo separa del borde derecho */
+    top: 50%;
+    /* Lo posiciona verticalmente al centro */
+    transform: translateY(-50%);
+    /* Ajusta su posición vertical */
+    color: #6b7280;
+    /* Establece el color del icono */
+    display: flex;
+    /* Activa Flexbox */
+    align-items: center;
+    /* Centra verticalmente */
+}
+
+/* Contenedor de las listas desplegables */
+.floating-select-box {
+    position: relative;
+    /* Permite posicionar elementos internos */
+    border: 1px solid #d1d5db;
+    /* Agrega un borde gris */
+    border-radius: 8px;
+    /* Redondea las esquinas */
+    background-color: #ffffff;
+    /* Establece el fondo blanco */
+    height: 48px;
+    /* Define la altura */
+    padding: 6px 12px;
+    /* Agrega espacio interno */
+    display: flex;
+    /* Activa Flexbox */
+    flex-direction: column;
+    /* Organiza los elementos verticalmente */
+    justify-content: center;
+    /* Centra el contenido */
+    transition: border-color 0.2s, box-shadow 0.2s;
+    /* Suaviza los cambios */
+}
+
+/* Resalta la lista desplegable cuando está seleccionada */
+.floating-select-box:focus-within {
+    border-color: #243746;
+    /* Cambia el color del borde */
+    box-shadow: 0 0 0 1px #243746;
+    /* Agrega un resaltado */
+}
+
+/* Etiqueta interna de la lista desplegable */
+.floating-select-box label {
+    font-size: 11px;
+    /* Define el tamaño del texto */
+    color: #6b7280;
+    /* Establece el color */
+    line-height: 1.1;
+    /* Ajusta la separación entre líneas */
+    margin-bottom: 2px;
+    /* Agrega una pequeña separación */
+}
+
+/* Lista desplegable para seleccionar una opción */
+.floating-select-box select {
+    border: none;
+    /* Elimina el borde */
+    background: transparent;
+    /* Permite ver el fondo del contenedor */
+    font-size: 14px;
+    /* Define el tamaño del texto */
+    color: #111827;
+    /* Establece el color */
+    width: 100%;
+    /* Ocupa todo el ancho */
+    outline: none;
+    /* Elimina el contorno */
+    cursor: pointer;
+    /* Muestra el cursor de selección */
+}
+
+/* ------------------------------------------
+   10.5 CASILLAS DE VERIFICACIÓN
+   ------------------------------------------ */
+
+/* Organiza las casillas y sus textos */
+.chk-checkbox-row {
+    display: flex;
+    /* Coloca los elementos en fila */
+    align-items: flex-start;
+    /* Alinea los elementos arriba */
+    gap: 10px;
+    /* Separa la casilla del texto */
+    font-size: 13.5px;
+    /* Define el tamaño del texto */
+    color: #1f2937;
+    /* Establece el color */
+    cursor: pointer;
+    /* Muestra el cursor de selección */
+}
+
+/* Apariencia de las casillas de verificación */
+.chk-checkbox-row input[type="checkbox"] {
+    width: 17px;
+    /* Define el ancho */
+    height: 17px;
+    /* Define la altura */
+    margin-top: 2px;
+    /* Ajusta su posición vertical */
+    accent-color: #243746;
+    /* Cambia el color de selección */
+    border-radius: 4px;
+    /* Redondea las esquinas */
+    cursor: pointer;
+    /* Muestra el cursor de selección */
+    flex-shrink: 0;
+    /* Evita que la casilla se reduzca */
+}
+
+/* Enlaces que aparecen junto a las casillas */
+.chk-checkbox-row a {
+    color: #243746;
+    /* Establece el color del enlace */
+    text-decoration: underline;
+    /* Subraya el enlace */
+}
+
+/* ------------------------------------------
+   10.6 MÉTODOS DE ENVÍO
+   ------------------------------------------ */
+
+/* Contenedor de las opciones de envío */
+.shipping-tabs {
+    display: grid;
+    /* Activa Grid */
+    grid-template-columns: 1fr 1fr;
+    /* Crea dos columnas iguales */
+    gap: 12px;
+    /* Separa las opciones */
+    margin-bottom: 12px;
+    /* Agrega espacio inferior */
+}
+
+/* Botones para seleccionar el método de envío */
+.shipping-tab {
+    height: 48px;
+    /* Define la altura */
+    border: 1px solid #d1d5db;
+    /* Agrega un borde */
+    border-radius: 8px;
+    /* Redondea las esquinas */
+    background-color: #ffffff;
+    /* Establece el fondo blanco */
+    color: #111827;
+    /* Define el color del texto */
+    font-size: 14px;
+    /* Define el tamaño del texto */
+    font-weight: 500;
+    /* Establece el grosor */
+    cursor: pointer;
+    /* Muestra el cursor de selección */
+    transition: all 0.15s;
+    /* Suaviza los cambios */
+}
+
+/* Apariencia de la opción de envío seleccionada */
+.shipping-tab.active {
+    background-color: #f0f4f8;
+    /* Establece un fondo gris azulado */
+    border: 1.5px solid #243746;
+    /* Resalta el borde */
+    font-weight: 600;
+    /* Resalta el texto */
+}
+
+/* Caja que muestra el resultado del método de envío */
+.shipping-result-box {
+    display: flex;
+    /* Coloca la información en fila */
+    justify-content: space-between;
+    /* Separa los elementos */
+    align-items: center;
+    /* Centra verticalmente */
+    padding: 15px 16px;
+    /* Agrega espacio interno */
+    background-color: #f0f4f8;
+    /* Establece un fondo gris azulado */
+    border: 1.5px solid #243746;
+    /* Agrega un borde */
+    border-radius: 8px;
+    /* Redondea las esquinas */
+    font-size: 14px;
+    /* Define el tamaño del texto */
+    color: #111827;
+    /* Establece el color */
+}
+
+/* ------------------------------------------
+   10.7 MÉTODOS Y OPCIONES DE PAGO
+   ------------------------------------------ */
+
+/* Mensaje que informa sobre la seguridad del pago */
+.chk-secure-note {
+    font-size: 13.5px;
+    /* Define el tamaño del texto */
+    color: #6b7280;
+    /* Establece un color gris */
+    margin-bottom: 14px;
+    /* Agrega espacio inferior */
+}
+
+/* Contenedor general de las opciones de pago */
+.payment-accordion {
+    border: 1px solid #d1d5db;
+    /* Agrega un borde */
+    border-radius: 8px;
+    /* Redondea las esquinas */
+    overflow: hidden;
+    /* Oculta el contenido que sobresale */
+}
+
+/* Cabecera de cada método de pago */
+.payment-option-header {
+    display: flex;
+    /* Coloca los elementos en fila */
+    justify-content: space-between;
+    /* Separa la información y los logos */
+    align-items: flex-start;
+    /* Alinea los elementos arriba */
+    gap: 12px;
+    /* Separa los elementos */
+    padding: 15px 16px;
+    /* Agrega espacio interno */
+    background-color: #ffffff;
+    /* Establece el fondo blanco */
+    cursor: pointer;
+    /* Muestra el cursor de selección */
+}
+
+/* Apariencia de la opción de pago seleccionada */
+.payment-option-header.active {
+    background-color: #f0f4f8;
+    /* Establece un fondo gris azulado */
+    border-bottom: 1px solid #243746;
+    /* Agrega un borde inferior */
+}
+
+/* Agrega un borde superior a determinadas opciones */
+.payment-option-header.border-top {
+    border-top: 1px solid #d1d5db;
+    /* Dibuja una línea superior */
+}
+
+/* Contenedor de la opción de selección y su descripción */
+.payment-radio-left {
+    display: flex;
+    /* Coloca los elementos en fila */
+    align-items: flex-start;
+    /* Alinea los elementos arriba */
+    gap: 11px;
+    /* Separa el botón del texto */
+    font-size: 13.5px;
+    /* Define el tamaño del texto */
+    color: #111827;
+    /* Establece el color */
+    line-height: 1.4;
+    /* Mejora la separación entre líneas */
+}
+
+/* Botones circulares de selección del método de pago */
+.payment-radio-left input[type="radio"] {
+    width: 17px;
+    /* Define el ancho */
+    height: 17px;
+    /* Define la altura */
+    margin-top: 2px;
+    /* Ajusta su posición vertical */
+    accent-color: #243746;
+    /* Cambia el color de selección */
+    flex-shrink: 0;
+    /* Evita que se reduzca */
+}
+
+/* Contenedor de los logos de tarjetas y medios de pago */
+.payment-logos {
+    display: flex;
+    /* Coloca los logos en fila */
+    align-items: center;
+    /* Centra verticalmente */
+    gap: 4px;
+    /* Separa los logos */
+    flex-shrink: 0;
+    /* Evita que se reduzcan */
+}
+
+/* Estilo general de las etiquetas de tarjetas */
+.badge-card {
+    font-size: 10px;
+    /* Define el tamaño del texto */
+    font-weight: 700;
+    /* Resalta las letras */
+    padding: 3px 6px;
+    /* Agrega espacio interno */
+    border-radius: 3px;
+    /* Redondea ligeramente las esquinas */
+    border: 1px solid #d1d5db;
+    /* Agrega un borde */
+    background-color: #ffffff;
+    /* Establece el fondo blanco */
+    color: #1f2937;
+    /* Define el color del texto */
+}
+
+/* Colores correspondientes a cada medio de pago */
+.badge-visa {
+    background-color: #1a1f71;
+    /* Fondo azul de Visa */
+    color: #ffffff;
+    /* Texto blanco */
+    border-color: #1a1f71;
+    /* Borde del mismo color */
+}
+
+.badge-mc {
+    background-color: #111827;
+    /* Fondo oscuro */
+    color: #f59e0b;
+    /* Texto amarillo */
+    border-color: #111827;
+    /* Borde oscuro */
+}
+
+.badge-amex {
+    background-color: #016fd0;
+    /* Fondo azul de American Express */
+    color: #ffffff;
+    /* Texto blanco */
+    border-color: #016fd0;
+    /* Borde azul */
+}
+
+.badge-mp {
+    background-color: #ffe600;
+    /* Fondo amarillo de Mercado Pago */
+    color: #1a1f71;
+    /* Texto azul oscuro */
+    border-color: #e5cf00;
+    /* Borde amarillo oscuro */
+}
+
+/* Contenido desplegable de cada método de pago */
+.payment-option-body {
+    background-color: #f4f4f5;
+    /* Establece un fondo gris claro */
+    padding: 16px;
+    /* Agrega espacio interno */
+}
+
+/* Mensaje informativo sobre los intereses del pago */
+.payment-interest-note {
+    font-size: 12.5px;
+    /* Define el tamaño del texto */
+    color: #4b5563;
+    /* Establece un color gris */
+}
+
+/* Descripción del método de pago Yape */
+.yape-desc {
+    font-size: 13.5px;
+    /* Define el tamaño del texto */
+    color: #374151;
+    /* Establece el color */
+}
+
+/* Contenedor de las confirmaciones legales */
+.chk-legal-checks {
+    margin: 22px 0;
+    /* Agrega espacio vertical */
+}
+
+/* Botón principal para realizar el pago */
+.btn-pagar-gmo {
+    width: 100%;
+    /* Ocupa todo el ancho disponible */
+    height: 54px;
+    /* Define la altura */
+    background-color: #2c3e4c;
+    /* Establece el fondo azul oscuro */
+    color: #ffffff;
+    /* Coloca el texto en blanco */
+    border: none;
+    /* Elimina el borde */
+    border-radius: 8px;
+    /* Redondea las esquinas */
+    font-size: 16px;
+    /* Define el tamaño del texto */
+    font-weight: 600;
+    /* Resalta el texto */
+    cursor: pointer;
+    /* Muestra el cursor de selección */
+    transition: background-color 0.2s;
+    /* Suaviza el cambio de fondo */
+}
+
+/* Efecto al pasar el cursor por el botón de pago */
+.btn-pagar-gmo:hover {
+    background-color: #1e2b36;
+    /* Oscurece el fondo */
+}
+
+/* ------------------------------------------
+   10.8 COLUMNA DERECHA: RESUMEN DE COMPRA
+   ------------------------------------------ */
+
+/* Columna donde se muestra el resumen del pedido */
+.chk-right-column {
+    background-color: #f5f5f5;
+    /* Establece un fondo gris claro */
+    padding: 36px 8% 60px 5%;
+    /* Agrega espacio interno */
+}
+
+/* Contenedor del resumen de compra */
+.chk-right-wrapper {
+    max-width: 420px;
+    /* Limita el ancho del contenido */
+    position: sticky;
+    /* Mantiene el resumen visible al desplazarse */
+    top: 28px;
+    /* Define la distancia desde la parte superior */
+}
+
+/* Lista de productos incluidos en el resumen */
+.chk-summary-items {
+    display: flex;
+    /* Activa Flexbox */
+    flex-direction: column;
+    /* Organiza los productos verticalmente */
+    gap: 16px;
+    /* Separa los productos */
+    margin-bottom: 22px;
+    /* Agrega espacio inferior */
+}
+
+/* Tarjeta de cada producto del resumen */
+.chk-item-card {
+    display: flex;
+    /* Coloca imagen e información en fila */
+    align-items: center;
+    /* Centra verticalmente */
+    gap: 14px;
+    /* Separa los elementos */
+}
+
+/* Contenedor de la miniatura del producto */
+.chk-item-thumb {
+    position: relative;
+    /* Permite posicionar la cantidad */
+    width: 64px;
+    /* Define el ancho */
+    height: 64px;
+    /* Define la altura */
+    background-color: #ffffff;
+    /* Establece el fondo blanco */
+    border: 1px solid #e5e7eb;
+    /* Agrega un borde */
+    border-radius: 8px;
+    /* Redondea las esquinas */
+    display: flex;
+    /* Activa Flexbox */
+    align-items: center;
+    /* Centra verticalmente */
+    justify-content: center;
+    /* Centra horizontalmente */
+    padding: 6px;
+    /* Agrega espacio interno */
+    flex-shrink: 0;
+    /* Evita que la miniatura se reduzca */
+}
+
+/* Imagen que aparece en la miniatura */
+.chk-item-thumb img {
+    width: 100%;
+    /* Ocupa todo el ancho */
+    height: 100%;
+    /* Ocupa toda la altura */
+    object-fit: contain;
+    /* Mantiene la proporción */
+}
+
+/* Indicador de cantidad de productos */
+.chk-item-badge {
+    position: absolute;
+    /* Permite ubicarlo sobre la miniatura */
+    top: -8px;
+    /* Lo desplaza hacia arriba */
+    right: -8px;
+    /* Lo desplaza hacia la derecha */
+    background-color: #111827;
+    /* Establece un fondo oscuro */
+    color: #ffffff;
+    /* Coloca el número en blanco */
+    font-size: 11.5px;
+    /* Define el tamaño del número */
+    font-weight: 700;
+    /* Resalta el número */
+    min-width: 21px;
+    /* Define un ancho mínimo */
+    height: 21px;
+    /* Define la altura */
+    border-radius: 50%;
+    /* Convierte el indicador en círculo */
+    display: flex;
+    /* Activa Flexbox */
+    align-items: center;
+    /* Centra verticalmente */
+    justify-content: center;
+    /* Centra horizontalmente */
+    padding: 0 5px;
+    /* Agrega espacio horizontal */
+}
+
+/* Información del producto dentro del resumen */
+.chk-item-details {
+    flex: 1;
+    /* Ocupa el espacio disponible */
+}
+
+/* Nombre del producto del resumen */
+.chk-item-title {
+    font-size: 13.5px;
+    /* Define el tamaño del nombre */
+    font-weight: 500;
+    /* Establece el grosor */
+    color: #111827;
+    /* Define el color */
+}
+
+/* Código o referencia del producto */
+.chk-item-sku {
+    font-size: 12px;
+    /* Define el tamaño del texto */
+    color: #6b7280;
+    /* Establece un color gris */
+    margin-top: 2px;
+    /* Agrega espacio superior */
+}
+
+/* Precio del producto en el resumen */
+.chk-item-price {
+    font-size: 14px;
+    /* Define el tamaño del precio */
+    font-weight: 500;
+    /* Resalta ligeramente el precio */
+    color: #111827;
+    /* Establece el color */
+}
+
+/* ------------------------------------------
+   10.9 CAMPO PARA CUPONES DE DESCUENTO
+   ------------------------------------------ */
+
+/* Contenedor general del cupón */
+.chk-coupon-wrapper {
+    background-color: #ffffff;
+    /* Establece el fondo blanco */
+    border: 1px solid #e5e7eb;
+    /* Agrega un borde */
+    border-radius: 10px;
+    /* Redondea las esquinas */
+    padding: 10px;
+    /* Agrega espacio interno */
+    margin-bottom: 22px;
+    /* Agrega espacio inferior */
+}
+
+/* Organiza el campo y el botón del cupón */
+.chk-coupon-box {
+    display: flex;
+    /* Coloca los elementos en fila */
+    gap: 10px;
+    /* Separa el campo del botón */
+}
+
+/* Campo donde se escribe el código de descuento */
+.chk-coupon-box input {
+    flex: 1;
+    /* Ocupa el espacio disponible */
+    height: 44px;
+    /* Define la altura */
+    padding: 0 12px;
+    /* Agrega espacio horizontal */
+    border: 1px solid #d1d5db;
+    /* Agrega un borde */
+    border-radius: 7px;
+    /* Redondea las esquinas */
+    font-size: 14px;
+    /* Define el tamaño del texto */
+    outline: none;
+    /* Elimina el contorno predeterminado */
+}
+
+/* Resalta el campo del cupón cuando está seleccionado */
+.chk-coupon-box input:focus {
+    border-color: #243746;
+    /* Cambia el color del borde */
+}
+
+/* Botón para aplicar el cupón */
+.chk-coupon-box button {
+    padding: 0 18px;
+    /* Agrega espacio horizontal */
+    height: 44px;
+    /* Define la altura */
+    background-color: #f3f4f6;
+    /* Establece un fondo gris claro */
+    color: #6b7280;
+    /* Define el color del texto */
+    border: 1px solid #e5e7eb;
+    /* Agrega un borde */
+    border-radius: 7px;
+    /* Redondea las esquinas */
+    font-size: 14px;
+    /* Define el tamaño del texto */
+    font-weight: 500;
+    /* Establece el grosor */
+    cursor: pointer;
+    /* Muestra el cursor de selección */
+    transition: all 0.2s;
+    /* Suaviza los cambios */
+}
+
+/* Apariencia del botón cuando el cupón está listo para aplicarse */
+.chk-coupon-box button.ready {
+    background-color: #2c3e4c;
+    /* Cambia el fondo a azul oscuro */
+    color: #ffffff;
+    /* Coloca el texto en blanco */
+    border-color: #2c3e4c;
+    /* Cambia el color del borde */
+}
+
+/* ------------------------------------------
+   10.10 TOTALES DEL PEDIDO
+   ------------------------------------------ */
+
+/* Contenedor de los importes de la compra */
+.chk-totals-box {
+    display: flex;
+    /* Activa Flexbox */
+    flex-direction: column;
+    /* Organiza los importes verticalmente */
+    gap: 10px;
+    /* Separa cada fila */
+    font-size: 14px;
+    /* Define el tamaño del texto */
+    color: #1f2937;
+    /* Establece el color */
+}
+
+/* Fila individual de los importes */
+.chk-total-row {
+    display: flex;
+    /* Coloca los elementos en fila */
+    justify-content: space-between;
+    /* Separa descripción e importe */
+    align-items: center;
+    /* Centra verticalmente */
+}
+
+/* Resalta el importe del descuento */
+.text-discount {
+    color: #dc2626;
+    /* Establece el color rojo */
+    font-weight: 600;
+    /* Resalta el texto */
+}
+
+/* Contenedor del importe final */
+.chk-final-total {
+    display: flex;
+    /* Coloca los elementos en fila */
+    justify-content: space-between;
+    /* Separa el texto y el importe */
+    align-items: baseline;
+    /* Alinea los textos por su línea base */
+    margin-top: 10px;
+    /* Agrega espacio superior */
+    padding-top: 12px;
+    /* Agrega espacio interno superior */
+}
+
+/* Palabra que identifica el total */
+.total-word {
+    font-size: 18px;
+    /* Define el tamaño del texto */
+    font-weight: 600;
+    /* Resalta el texto */
+    color: #111827;
+    /* Establece el color */
+}
+
+/* Agrupa la moneda y el importe final */
+.total-amount-group {
+    display: flex;
+    /* Coloca los elementos en fila */
+    align-items: baseline;
+    /* Alinea los textos por su línea base */
+    gap: 6px;
+    /* Separa la moneda del importe */
+}
+
+/* Código de la moneda */
+.currency-code {
+    font-size: 12px;
+    /* Define el tamaño del texto */
+    color: #6b7280;
+    /* Establece un color gris */
+}
+
+/* Importe final de la compra */
+.total-amount-group strong {
+    font-size: 22px;
+    /* Define el tamaño del importe */
+    font-weight: 700;
+    /* Resalta el importe */
+    color: #111827;
+    /* Establece el color */
+}
+
+/* ------------------------------------------
+   10.11 COMPROBANTE DE COMPRA FINAL
+   ------------------------------------------ */
+
+/* Contenedor principal del comprobante */
+.chk-receipt-container {
+    max-width: 620px;
+    /* Limita el ancho del comprobante */
+    margin: 50px auto;
+    /* Centra el comprobante y agrega espacio */
+    padding: 36px;
+    /* Agrega espacio interno */
+    background-color: #ffffff;
+    /* Establece el fondo blanco */
+    border: 1px solid #e5e7eb;
+    /* Agrega un borde */
+    border-radius: 10px;
+    /* Redondea las esquinas */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+    /* Agrega una sombra suave */
+}
+
+/* Cabecera del comprobante */
+.receipt-header {
+    display: flex;
+    /* Coloca los elementos en fila */
+    align-items: center;
+    /* Centra verticalmente */
+    gap: 16px;
+    /* Separa los elementos */
+    margin-bottom: 20px;
+    /* Agrega espacio inferior */
+}
+
+/* Círculo con el símbolo de compra exitosa */
+.receipt-check {
+    width: 48px;
+    /* Define el ancho */
+    height: 48px;
+    /* Define la altura */
+    border-radius: 50%;
+    /* Convierte el elemento en círculo */
+    background-color: #15803d;
+    /* Establece el fondo verde */
+    color: #ffffff;
+    /* Coloca el símbolo en blanco */
+    font-size: 24px;
+    /* Define el tamaño del símbolo */
+    display: flex;
+    /* Activa Flexbox */
+    align-items: center;
+    /* Centra verticalmente */
+    justify-content: center;
+    /* Centra horizontalmente */
+    flex-shrink: 0;
+    /* Evita que el círculo se reduzca */
+}
+
+/* Tarjeta que contiene el resumen del comprobante */
+.receipt-summary-card {
+    background-color: #f9fafb;
+    /* Establece un fondo gris claro */
+    border: 1px solid #e5e7eb;
+    /* Agrega un borde */
+    border-radius: 8px;
+    /* Redondea las esquinas */
+    padding: 18px;
+    /* Agrega espacio interno */
+    margin: 20px 0;
+    /* Agrega espacio vertical */
+    font-size: 14px;
+    /* Define el tamaño del texto */
+}
+
+/* Fila de información dentro del comprobante */
+.receipt-line {
+    display: flex;
+    /* Coloca los datos en fila */
+    justify-content: space-between;
+    /* Separa los datos */
+    padding: 8px 0;
+    /* Agrega espacio vertical */
+    border-bottom: 1px solid #e5e7eb;
+    /* Separa las filas */
+    gap: 16px;
+    /* Separa los elementos */
+}
+
+/* Elimina el borde de la última fila */
+.receipt-line:last-child {
+    border-bottom: none;
+    /* Quita la línea inferior */
+}
+
+/* Contenedor de los botones del comprobante */
+.receipt-buttons {
+    display: flex;
+    /* Coloca los botones en fila */
+    gap: 12px;
+    /* Separa los botones */
+}
+
+/* Botón para regresar a la página principal */
+.btn-receipt-home {
+    flex: 1;
+    /* Ocupa el espacio disponible */
+    text-align: center;
+    /* Centra el texto */
+    padding: 14px;
+    /* Agrega espacio interno */
+    background-color: #2c3e4c;
+    /* Establece el fondo azul oscuro */
+    color: #ffffff;
+    /* Coloca el texto en blanco */
+    text-decoration: none;
+    /* Elimina el subrayado */
+    border-radius: 8px;
+    /* Redondea las esquinas */
+    font-weight: 600;
+    /* Resalta el texto */
+    font-size: 14px;
+    /* Define el tamaño del texto */
+}
+
+/* Botón para imprimir el comprobante */
+.btn-receipt-print {
+    padding: 14px 20px;
+    /* Agrega espacio interno */
+    background-color: #ffffff;
+    /* Establece el fondo blanco */
+    color: #2c3e4c;
+    /* Define el color del texto */
+    border: 1px solid #2c3e4c;
+    /* Agrega un borde */
+    border-radius: 8px;
+    /* Redondea las esquinas */
+    font-weight: 600;
+    /* Resalta el texto */
+    font-size: 14px;
+    /* Define el tamaño del texto */
+    cursor: pointer;
+    /* Muestra el cursor de selección */
+}
+
+
+
+/* ==========================================
+   11. USUARIO CON SESIÓN INICIADA
+   ========================================== */
+
+.cuenta-usuario {
+    display: flex;                  /* Coloca el saludo y el botón en una fila */
+    align-items: center;            /* Centra los elementos verticalmente */
+    gap: 12px;                       /* Separa el saludo del botón */
+}
+
+.cuenta-identidad {
+    display: flex;                  /* Coloca el icono y el saludo en una fila */
+    align-items: center;            /* Centra ambos elementos verticalmente */
+    gap: 8px;                        /* Separa el icono del saludo */
+}
+
+.cuenta-icono {
+    color: #293b53;                 /* Mantiene el color del encabezado */
+    flex-shrink: 0;                 /* Evita que el icono se reduzca */
+}
+
+.cuenta-saludo {
+    color: #293b53;                 /* Texto azul oscuro */
+    font-size: 0.9rem;              /* Tamaño del saludo */
+    font-weight: bold;              /* Resalta el nombre del usuario */
+    white-space: nowrap;            /* Evita que el saludo se divida */
+}
+
+.btn-cerrar-sesion {
+    display: flex;                  /* Alinea el icono y el texto */
+    align-items: center;            /* Centra el contenido */
+    justify-content: center;        /* Centra el contenido horizontalmente */
+    gap: 6px;                       /* Separa el icono del texto */
+    background-color: #293b53;      /* Fondo azul oscuro */
+    color: white;                   /* Texto e icono blancos */
+    border: none;                   /* Elimina el borde predeterminado */
+    border-radius: 20px;            /* Redondea los bordes */
+    padding: 8px 12px;              /* Espacio interno */
+    font-size: 0.72rem;              /* Tamaño del texto */
+    font-weight: 600;               /* Resalta ligeramente el texto */
+    cursor: pointer;                /* Muestra la mano al pasar el cursor */
+    transition: background-color 0.3s ease,
+                transform 0.3s ease; /* Suaviza los efectos */
+}
+
+.btn-cerrar-sesion:hover {
+    background-color: #405675;      /* Aclara el azul al pasar el cursor */
+    transform: translateY(-1px);    /* Eleva ligeramente el botón */
 }

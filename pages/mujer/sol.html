@@ -22,27 +22,33 @@
                 <li><a href="../inicio/index.html">Inicio</a></li>
                 <li><a href="../sedes/sedes.html">Sedes</a></li>
 
+                <!-- Menú desplegable: Lentes Oftálmicos -->
                 <li class="dropdown">
-                    <a href="#">Lentes Oftálmicos ▾</a>
+                    <a href="#" class="active">Lentes Oftálmicos ▾</a>
                     <ul class="dropdown-menu">
+                        <li><a href="../todo/oftalmicosall.html">TODOS</a></li>
                         <li><a href="../mujer/index.html">Mujer</a></li>
                         <li><a href="../hombre/index.html">Hombre</a></li>
                         <li><a href="../niño/index.html">Niños</a></li>
                     </ul>
                 </li>
 
+                <!-- Menú desplegable: Lentes de Sol -->
                 <li class="dropdown">
-                    <a href="#" class="active">Lentes de Sol ▾</a>
+                    <a href="#">Lentes de Sol ▾</a>
                     <ul class="dropdown-menu">
+                        <li><a href="../todo/solall.html">TODOS</a></li>
                         <li><a href="../mujer/sol.html">Mujer</a></li>
                         <li><a href="../hombre/sol.html">Hombre</a></li>
                         <li><a href="../niño/sol.html">Niños</a></li>
                     </ul>
                 </li>
 
+                <!-- Menú desplegable: Lentes de Contacto -->
                 <li class="dropdown">
                     <a href="#">Lentes de Contacto ▾</a>
                     <ul class="dropdown-menu">
+                        <li><a href="../todo/contactoall.html">TODOS</a></li>
                         <li><a href="../lentes de contacto/cont-miopia.html">Miopía e Hipermetropía</a></li>
                         <li><a href="../lentes de contacto/cont-astigmatismo.html">Astigmatismo</a></li>
                         <li><a href="../lentes de contacto/cont-presbicia.html">Presbicia</a></li>
@@ -59,6 +65,17 @@
                     <path d="M5 21v-2a7 7 0 0 1 14 0v2" />
                 </svg>
             </button>
+        </div>
+                    <!-- ÍCONO BOLSA DE COMPRAS QUE ABRE LA PÁGINA DEL CARRITO -->
+        <div>
+            <a href="../carrito/carrito.html" class="btn-carrito" title="Carrito de compras">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 7h12l1 13H5L6 7z" />
+                    <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+                </svg>
+                <span id="contadorCarrito" class="contador-carrito">0</span>
+            </a>
         </div>
     </header>
 
