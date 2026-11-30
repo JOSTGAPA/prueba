@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Cuenta - Óptica G&A</title>
+    <link rel="stylesheet" href="../../css/style.css">
+</head>
+
+<body class="body-login">
+    <!-- VISTA INICIAR SESIÓN -->
+    <div id="bloqueLogin" class="ventana-box">
+        <h2>Iniciar sesión</h2>
+        <p class="subtitulo">Ingresa a tu cuenta de Óptica G&A.</p>
+
+        <form id="formLogin">
+            <label for="correoLogin">Correo electrónico:</label>
+            <input type="email" id="correoLogin" required>
+
+            <label for="passwordLogin">Contraseña:</label>
+            <input type="password" id="passwordLogin" required>
+
+            <button type="submit">Iniciar sesión</button>
+        </form>
+
+        <p class="cambio-vista">¿No tienes una cuenta?
+            <a href="#" id="linkCrearCuenta">Crear cuenta</a>
+        </p>
+
+        <button type="button" id="btnCerrarLogin" class="btn-cerrar">Cerrar</button>
+    </div>
+
+    <!-- VISTA CREAR CUENTA -->
+    <div id="bloqueRegistro" class="ventana-box oculto">
+        <h2>Crear cuenta</h2>
+        <p class="subtitulo">Regístrate en Óptica G&A.</p>
+
+        <form id="formRegistro">
+            <label for="nombreRegistro">Nombre:</label>
+            <input type="text" id="nombreRegistro" required>
+
+            <label for="apellidoRegistro">Apellido:</label>
+            <input type="text" id="apellidoRegistro" required>
+
+            <label for="correoRegistro">Correo electrónico:</label>
+            <input type="email" id="correoRegistro" required>
+
+            <label for="passwordRegistro">Contraseña:</label>
+            <input type="password" id="passwordRegistro" required>
+
+            <button type="submit">Crear cuenta</button>
+        </form>
+
+        <p class="cambio-vista">¿Ya tienes una cuenta?
+            <a href="#" id="linkIniciarSesion">Iniciar sesión</a>
+        </p>
+
+        <button type="button" id="btnCerrarRegistro" class="btn-cerrar">Cerrar</button>
+    </div>
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

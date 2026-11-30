@@ -1,11 +1,10 @@
-
 /* ==========================================
    ÓPTICA G&A - ARCHIVO JAVASCRIPT
    ========================================== */
 
 
 /* ==========================================
-   1. ARRAYS PARALELOS Y MANIPULACIÓN DEL DOM
+1. ARRAYS PARALELOS Y MANIPULACIÓN DEL DOM
    ========================================== */
 
 // Esperamos a que cargue todo el contenido HTML
@@ -65,7 +64,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 /* ==========================================
-   2. FUNCIONES DE FILTROS
+2. FUNCIONES DE FILTROS
    ========================================== */
 
 // Mostrar u ocultar el panel de filtros
@@ -169,7 +168,7 @@ function limpiarFiltros() {
 
 
 /* ==========================================
-   3. ORDENAMIENTO DE PRODUCTOS
+3. ORDENAMIENTO DE PRODUCTOS
    ========================================== */
 
 function ordenarProductos() {
@@ -212,7 +211,7 @@ function ordenarProductos() {
 
 
 /* ==========================================
-   4. EVENTOS E INTERACCIÓN CON PRODUCTOS
+4. EVENTOS E INTERACCIÓN CON PRODUCTOS
    ========================================== */
 
 // Esperamos a que cargue el contenido HTML
@@ -239,7 +238,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 /* ==========================================
-   5. VENTANA DE SUSCRIPCIÓN
+5. VENTANA DE SUSCRIPCIÓN
    ========================================== */
 
 // Mostrar la ventana de suscripción
@@ -307,42 +306,46 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 /* ==========================================
-   6. ACCESO A LA CUENTA (LOGIN Y REGISTRO)
+6. ACCESO A LA CUENTA (VENTANA INDEPENDIENTE)
    ========================================== */
+
+// Abrir la ventana independiente de login/registro
+function abrirVentanaLogin() {
+    const ancho = 450;
+    const alto = 580;
+    const izquierda = (screen.width - ancho) / 2;
+    const arriba = (screen.height - alto) / 2;
+
+    let rutaLogin = "../login/login.html";
+    if (window.location.pathname.includes("/login/")) {
+        rutaLogin = "login.html";
+    } else {
+        const cssLink = document.querySelector('link[href*="style.css"]');
+        if (cssLink && cssLink.getAttribute("href").startsWith("../../../")) {
+            rutaLogin = "../../login/login.html";
+        }
+    }
+
+    window.open(
+        rutaLogin,
+        "IniciarSesion",
+        `width=${ancho},height=${alto},top=${arriba},left=${izquierda},resizable=no`
+    );
+}
 
 // Mostrar la ventana de inicio de sesión
 function mostrarLogin() {
-
-    let login = document.getElementById("ventanaLogin");
-    let registro = document.getElementById("ventanaRegistro");
-
-    // Ocultamos el registro
-    if (registro) {
-        registro.style.display = "none";
-    }
-
-    // Mostramos el inicio de sesión
-    if (login) {
-        login.style.display = "flex";
-    }
+    cerrarLogin();
+    cerrarRegistro();
+    abrirVentanaLogin();
 }
 
 
 // Mostrar la ventana de creación de cuenta
 function mostrarRegistro() {
-
-    let login = document.getElementById("ventanaLogin");
-    let registro = document.getElementById("ventanaRegistro");
-
-    // Ocultamos el inicio de sesión
-    if (login) {
-        login.style.display = "none";
-    }
-
-    // Mostramos el registro
-    if (registro) {
-        registro.style.display = "flex";
-    }
+    cerrarLogin();
+    cerrarRegistro();
+    abrirVentanaLogin();
 }
 
 
@@ -392,6 +395,7 @@ function actualizarEstadoCuenta() {
 
         const botonCuenta = document.createElement("button");
 
+        botonCuenta.id = "btnCuenta";
         botonCuenta.className = "btn-cuenta";
         botonCuenta.title = "Mi cuenta";
         botonCuenta.type = "button";
@@ -405,7 +409,7 @@ function actualizarEstadoCuenta() {
             </svg>
         `;
 
-        botonCuenta.addEventListener("click", mostrarLogin);
+        botonCuenta.addEventListener("click", abrirVentanaLogin);
 
         // Reemplazamos el bloque del usuario por el icono
         const bloqueAnterior = cuentaHeader.querySelector(".cuenta-usuario");
@@ -513,13 +517,13 @@ function cerrarSesion() {
     actualizarEstadoCuenta();
 
     // Informamos que la sesión se cerró
-    alert("Has cerrado sesión correctamente.");
+    abrirVentanaAviso("Sesión cerrada", "Has cerrado sesión correctamente.", "exito");
 }
 
 
 
 /* ==========================================
-   7. REGISTRO E INICIO DE SESIÓN
+7. REGISTRO E INICIO DE SESIÓN
    ========================================== */
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -573,7 +577,11 @@ document.addEventListener("DOMContentLoaded", function () {
             // Comprobamos que tenga mínimo 7 caracteres y 3 condiciones
             if (password.length < 7 || condiciones < 3) {
 
-                alert("La contraseña debe tener mínimo 7 caracteres y cumplir al menos 3 de estas condiciones: mayúscula, minúscula, número y carácter especial.");
+                abrirVentanaAviso(
+                    "Contraseña inválida",
+                    "La contraseña debe tener mínimo 7 caracteres y cumplir al menos 3 condiciones: mayúscula, minúscula, número y carácter especial.",
+                    "error"
+                );
 
                 return;
             }
@@ -593,10 +601,14 @@ document.addEventListener("DOMContentLoaded", function () {
                 }
             }
 
-            // Si el correo ya existe, mostramos un mensaje
+            // Si el correo ya existe, mostramos ventana de error
             if (correoRepetido) {
 
-                alert("Este correo ya tiene una cuenta registrada.");
+                abrirVentanaAviso(
+                    "Correo ya registrado",
+                    "Este correo ya tiene una cuenta registrada.",
+                    "error"
+                );
 
                 return;
             }
@@ -616,17 +628,28 @@ document.addEventListener("DOMContentLoaded", function () {
             // Guardamos las cuentas en el navegador
             localStorage.setItem("cuentasOptica", JSON.stringify(cuentas));
 
-            // Mostramos un mensaje de confirmación
-            alert("¡Cuenta creada correctamente!");
-
             // Limpiamos los campos del formulario
             formularioRegistro.reset();
 
-            // Volvemos a la ventana de inicio de sesión
-            mostrarLogin();
+            // Cambiamos la vista de login.html a Iniciar sesión
+            const bloqueLogin = document.getElementById("bloqueLogin");
+            const bloqueRegistro = document.getElementById("bloqueRegistro");
+            if (bloqueLogin && bloqueRegistro) {
+                bloqueRegistro.classList.add("oculto");
+                bloqueLogin.classList.remove("oculto");
+            } else {
+                mostrarLogin();
+            }
 
             // Colocamos el correo registrado en el login
             document.getElementById("correoLogin").value = correo;
+
+            // Abrimos ventana emergente de éxito
+            abrirVentanaAviso(
+                "¡Cuenta creada correctamente!",
+                "Tu cuenta ha sido creada exitosamente.",
+                "exito"
+            );
 
         });
     }
@@ -670,21 +693,38 @@ document.addEventListener("DOMContentLoaded", function () {
                 // GUARDAMOS EL USUARIO QUE INICIÓ SESIÓN
                 localStorage.setItem("usuarioActivo", correo);
 
-                // Actualizamos el encabezado para mostrar su nombre
-                actualizarEstadoCuenta();
+                // Actualizamos el encabezado en la ventana principal
+                if (window.opener && !window.opener.closed && typeof window.opener.actualizarEstadoCuenta === "function") {
+                    window.opener.actualizarEstadoCuenta();
+                } else {
+                    actualizarEstadoCuenta();
+                }
 
-                alert("¡Bienvenido a Óptica G&A!");
+                // Abrimos ventana emergente de bienvenida
+                abrirVentanaAviso(
+                    "¡Bienvenido a Óptica G&A!",
+                    "Has iniciado sesión correctamente.",
+                    "exito"
+                );
 
                 // Limpiamos el formulario
                 formularioLogin.reset();
 
-                // Cerramos la ventana
-                cerrarLogin();
+                // Cerramos la ventana de login
+                if (document.getElementById("bloqueLogin")) {
+                    window.close();
+                } else {
+                    cerrarLogin();
+                }
 
             } else {
 
-                // Si los datos son incorrectos
-                alert("Correo o contraseña incorrectos.");
+                // Si los datos son incorrectos, abrimos ventana emergente de error
+                abrirVentanaAviso(
+                    "Error al iniciar sesión",
+                    "Correo electrónico o contraseña incorrectos.",
+                    "error"
+                );
 
             }
 
@@ -695,7 +735,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 /* ==========================================
-   8. CARRITO DE COMPRAS CON LOCALSTORAGE
+8. CARRITO DE COMPRAS CON LOCALSTORAGE
    ========================================== */
 
 var carrito = JSON.parse(localStorage.getItem('carritoOpticaGA')) || [];
@@ -1026,8 +1066,8 @@ function finalizarCompra() {
 
     // Si no existe una sesión, bloquear el acceso
     if (!usuarioActivo) {
-        alert("Inicie sesión para poder continuar.");
-        mostrarLogin();
+        abrirVentanaAviso("Inicia sesión", "Inicie sesión para poder continuar con su compra.", "error");
+        abrirVentanaLogin();
         return;
     }
 
@@ -1057,7 +1097,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 /* ==========================================
-   10. LÓGICA DEL CHECKOUT ESTILO GMO
+10. LÓGICA DEL CHECKOUT ESTILO GMO
    ========================================== */
 
 let carritoChk = JSON.parse(localStorage.getItem('carritoOpticaGA')) || [];
@@ -1390,3 +1430,109 @@ function procesarPago(event) {
 
 // Cargar los productos cuando se abre el checkout
 document.addEventListener('DOMContentLoaded', cargarProductosCheckout);
+
+
+// ==========================================
+// 11. CONTROLES DE VENTANA INDEPENDIENTE (LOGIN.HTML)
+// ==========================================
+document.addEventListener('DOMContentLoaded', () => {
+    // 1. Eliminar los modales antiguos de login/registro en cualquier página del sitio
+    const modalLoginAntiguo = document.getElementById('ventanaLogin');
+    const modalRegistroAntiguo = document.getElementById('ventanaRegistro');
+    if (modalLoginAntiguo) modalLoginAntiguo.remove();
+    if (modalRegistroAntiguo) modalRegistroAntiguo.remove();
+
+    // 2. Conectar el ícono de cuenta en todas las páginas (evitando doble apertura)
+    document.querySelectorAll('.btn-cuenta').forEach((btn) => {
+        btn.removeAttribute('onclick');
+        btn.addEventListener('click', abrirVentanaLogin);
+    });
+
+    // 3. Controles internos dentro de login.html
+    const bloqueLogin = document.getElementById('bloqueLogin');
+    const bloqueRegistro = document.getElementById('bloqueRegistro');
+    const linkCrearCuenta = document.getElementById('linkCrearCuenta');
+    const linkIniciarSesion = document.getElementById('linkIniciarSesion');
+    const btnCerrarLogin = document.getElementById('btnCerrarLogin');
+    const btnCerrarRegistro = document.getElementById('btnCerrarRegistro');
+
+    if (linkCrearCuenta && bloqueLogin && bloqueRegistro) {
+        linkCrearCuenta.addEventListener('click', (e) => {
+            e.preventDefault();
+            bloqueLogin.classList.add('oculto');
+            bloqueRegistro.classList.remove('oculto');
+        });
+    }
+
+    if (linkIniciarSesion && bloqueLogin && bloqueRegistro) {
+        linkIniciarSesion.addEventListener('click', (e) => {
+            e.preventDefault();
+            bloqueRegistro.classList.add('oculto');
+            bloqueLogin.classList.remove('oculto');
+        });
+    }
+
+    if (btnCerrarLogin) {
+        btnCerrarLogin.addEventListener('click', () => window.close());
+    }
+
+    if (btnCerrarRegistro) {
+        btnCerrarRegistro.addEventListener('click', () => window.close());
+    }
+});
+
+
+// ==========================================
+// 12. VENTANA EMERGENTE DE AVISOS (AVISO.HTML)
+// ==========================================
+function abrirVentanaAviso(titulo, mensaje, tipo = 'exito') {
+    const ancho = 390;
+    const alto = 260;
+    const izquierda = (screen.width - ancho) / 2;
+    const arriba = (screen.height - alto) / 2;
+
+    let rutaAviso = "../login/aviso.html";
+    if (window.location.pathname.includes("/login/")) {
+        rutaAviso = "aviso.html";
+    } else {
+        const cssLink = document.querySelector('link[href*="style.css"]');
+        if (cssLink && cssLink.getAttribute("href").startsWith("../../../")) {
+            rutaAviso = "../../login/aviso.html";
+        }
+    }
+
+    const url = `${rutaAviso}?titulo=${encodeURIComponent(titulo)}&mensaje=${encodeURIComponent(mensaje)}&tipo=${encodeURIComponent(tipo)}`;
+
+    window.open(
+        url,
+        'VentanaAviso',
+        `width=${ancho},height=${alto},top=${arriba},left=${izquierda},resizable=no`
+    );
+}
+
+// Cargar el mensaje y estilo dentro de aviso.html
+document.addEventListener('DOMContentLoaded', () => {
+    const cajaAviso = document.getElementById('cajaAviso');
+    if (cajaAviso) {
+        const params = new URLSearchParams(window.location.search);
+        const titulo = params.get('titulo') || 'Aviso';
+        const mensaje = params.get('mensaje') || '';
+        const tipo = params.get('tipo') || 'exito';
+
+        document.getElementById('avisoTitulo').textContent = titulo;
+        document.getElementById('avisoMensaje').textContent = mensaje;
+
+        const icono = document.getElementById('avisoIcono');
+        if (tipo === 'error') {
+            cajaAviso.classList.add('error');
+            icono.textContent = '✕';
+        } else {
+            cajaAviso.classList.add('exito');
+            icono.textContent = '✓';
+        }
+
+        document.getElementById('btnCerrarAviso').addEventListener('click', () => {
+            window.close();
+        });
+    }
+});
